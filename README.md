@@ -47,6 +47,15 @@ La progression est enregistrée dans le navigateur. « Statistiques » permet de
 
 Le terminal est une simulation : il connaît les commandes du CCNA 1, pas tout IOS. Pour le reste, Packet Tracer est plus fidèle.
 
+## Fichiers téléchargés et antivirus
+
+La [dernière version](https://github.com/Stayx3811/ccna1-trainer/releases/latest) contient la page `ccna1-trainer.html` et le code en `.zip`. Les deux ont été analysés par VirusTotal, sans aucune détection : [la page](https://www.virustotal.com/gui/file/5e1afe7825af901534ab936de5ea129b853042bf72f90294db731b3c2237d147), [le code](https://www.virustotal.com/gui/file/2f1a693c2071a22fa208e9a6120e2253ff5aa70e8a8d1abf5c9cf0c5060cc66b).
+
+Le système peut quand même demander une confirmation, car les lanceurs ne sont pas signés :
+
+- Windows : « Informations complémentaires », puis « Exécuter quand même »
+- macOS : ouvrir le Terminal dans le dossier et taper `./lancer.sh`
+
 ## D'où viennent les questions
 
 Elles ont été rédigées pour cette application, ou sont calculées par `outils/construire.py` (conversions, sous-réseaux, IPv6, ports). Aucune question d'examen Cisco n'est reprise, et les bilans sont de simples regroupements de modules : réussir ici ne garantit pas la note à l'examen.
