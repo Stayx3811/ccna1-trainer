@@ -8,9 +8,11 @@ Une application pour réviser le CCNA 1 dans le navigateur, écrite pendant ma p
 
 ## Lancer
 
-### Sans rien installer
+### Dans le navigateur, sans rien installer
 
-Téléchargez [`ccna1-trainer.html`](https://github.com/Stayx3811/ccna1-trainer/releases/latest/download/ccna1-trainer.html) et ouvrez-le d'un double-clic. Tout est dans ce fichier : il marche sous Linux, macOS, Windows et sur téléphone.
+Ouvrez **[stayx3811.github.io/ccna1-trainer](https://stayx3811.github.io/ccna1-trainer/)**, sur ordinateur ou sur téléphone.
+
+Pour réviser sans connexion, téléchargez [`ccna1-trainer.html`](https://github.com/Stayx3811/ccna1-trainer/releases/latest/download/ccna1-trainer.html) et ouvrez-le d'un double-clic. Tout est dans ce fichier : il marche sous Linux, macOS, Windows et sur téléphone.
 
 ### Depuis le code
 
@@ -33,7 +35,7 @@ La page s'ouvre sur `http://127.0.0.1:8080/`. Ctrl+C dans le terminal arrête to
 
 | Page | Ce qu'on y fait |
 |---|---|
-| Par module, Session rapide | 187 questions avec correction immédiate et explication ; celles que vous ratez reviennent plus souvent |
+| Par module, Session rapide | 453 questions avec correction immédiate et explication ; celles que vous ratez reviennent plus souvent |
 | Bilans, Examen blanc | des séries chronométrées, corrigées à la fin seulement |
 | Cours, Flashcards, Tables | 17 fiches de synthèse, cartes à retourner, tableaux à remplir (couches OSI, ports, types ICMP) |
 | Terminal Cisco | 8 scénarios à configurer au clavier, avec les abréviations habituelles (`conf t`, `sh ip int br`) et une vérification des objectifs |

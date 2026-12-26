@@ -30,7 +30,7 @@ class Donnees(unittest.TestCase):
     def test_questions(self):
         donnees = charger("questions.json")
         questions, modules = donnees["questions"], charger("modules.json")["modules"]
-        self.assertGreaterEqual(len(questions), 180)
+        self.assertGreaterEqual(len(questions), 450)
         self.assertEqual(len({q["id"] for q in questions}), len(questions))
         self.assertEqual(len({q["q"] for q in questions}), len(questions))
         for m in modules:
