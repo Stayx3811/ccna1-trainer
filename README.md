@@ -51,7 +51,7 @@ Le terminal est une simulation : il connaît les commandes du CCNA 1, pas tout I
 
 ## Fichiers téléchargés et antivirus
 
-La [dernière version](https://github.com/Stayx3811/ccna1-trainer/releases/latest) contient la page `ccna1-trainer.html` et le code en `.zip`. Les deux ont été analysés par VirusTotal, sans aucune détection : [la page](https://www.virustotal.com/gui/file/5e1afe7825af901534ab936de5ea129b853042bf72f90294db731b3c2237d147), [le code](https://www.virustotal.com/gui/file/2f1a693c2071a22fa208e9a6120e2253ff5aa70e8a8d1abf5c9cf0c5060cc66b).
+La [dernière version](https://github.com/Stayx3811/ccna1-trainer/releases/latest) contient la page `ccna1-trainer.html` et le code en `.zip`. Les deux ont été analysés par VirusTotal, sans aucune détection : [la page](https://www.virustotal.com/gui/file/2f7b5ce9980b293ce31c38da10d5cd1a1a0a61aa906254451d504d45f06f0a13), [le code](https://www.virustotal.com/gui/file/ef1ebba88cb8bc9c10c66e1e299dc3ed912e38404adf5d86a45dd5c4b04ff7f9).
 
 Le système peut quand même demander une confirmation, car les lanceurs ne sont pas signés :
 
