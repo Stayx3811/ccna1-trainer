@@ -1,0 +1,1321 @@
+[
+ {
+  "n": 1,
+  "title": "Naviguer entre les modes",
+  "rows": [
+   {
+    "cmd": "enable",
+    "mode": "R>",
+    "desc": "Passer en mode privilégié, celui qui donne accès à tout"
+   },
+   {
+    "cmd": "disable",
+    "mode": "R#",
+    "desc": "Revenir en mode utilisateur"
+   },
+   {
+    "cmd": "configure terminal (conf t)",
+    "mode": "R#",
+    "desc": "Entrer en configuration globale"
+   },
+   {
+    "cmd": "exit",
+    "mode": "tous",
+    "desc": "Remonter d'un niveau"
+   },
+   {
+    "cmd": "end (ou Ctrl+Z)",
+    "mode": "sous-modes",
+    "desc": "Revenir directement en mode privilégié"
+   },
+   {
+    "cmd": "interface Gi0/0/0",
+    "mode": "R(config)#",
+    "desc": "Entrer dans le sous-mode d'une interface"
+   },
+   {
+    "cmd": "interface range Fa0/1 - 10",
+    "mode": "R(config)#",
+    "desc": "Configurer plusieurs interfaces d'un coup"
+   },
+   {
+    "cmd": "line console 0",
+    "mode": "R(config)#",
+    "desc": "Entrer dans le sous-mode de la ligne console"
+   },
+   {
+    "cmd": "line vty 0 15",
+    "mode": "R(config)#",
+    "desc": "Entrer dans le sous-mode des lignes d'accès distant"
+   },
+   {
+    "cmd": "R>",
+    "mode": "EXEC utilisateur",
+    "desc": "Consultation limitée"
+   },
+   {
+    "cmd": "R#",
+    "mode": "EXEC privilégié",
+    "desc": "Toutes les commandes de vérification et de gestion"
+   },
+   {
+    "cmd": "R(config)#",
+    "mode": "Configuration globale",
+    "desc": "Modifier la configuration"
+   },
+   {
+    "cmd": "R(config-if)#",
+    "mode": "Interface",
+    "desc": "Configurer une interface"
+   },
+   {
+    "cmd": "R(config-line)#",
+    "mode": "Ligne",
+    "desc": "Configurer console ou VTY"
+   },
+   {
+    "cmd": "R(config-subif)#",
+    "mode": "Sous-interface",
+    "desc": "Router-on-a-stick"
+   },
+   {
+    "cmd": "R(config-vlan)#",
+    "mode": "VLAN",
+    "desc": "Nommer un VLAN"
+   },
+   {
+    "cmd": "R(dhcp-config)#",
+    "mode": "Pool DHCP",
+    "desc": "Configurer un pool"
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "title": "Aide et raccourcis clavier",
+  "rows": [
+   {
+    "cmd": "?",
+    "mode": "",
+    "desc": "Liste les commandes disponibles dans le mode courant"
+   },
+   {
+    "cmd": "show ?",
+    "mode": "",
+    "desc": "Aide contextuelle sur les options d'une commande"
+   },
+   {
+    "cmd": "Tab",
+    "mode": "",
+    "desc": "Complète la commande commencée"
+   },
+   {
+    "cmd": "Flèche haut",
+    "mode": "",
+    "desc": "Rappelle la commande précédente"
+   },
+   {
+    "cmd": "Ctrl+C",
+    "mode": "",
+    "desc": "Quitte le mode configuration"
+   },
+   {
+    "cmd": "Ctrl+Z",
+    "mode": "",
+    "desc": "Revient en mode privilégié"
+   },
+   {
+    "cmd": "Ctrl+Shift+6",
+    "mode": "",
+    "desc": "Interrompt un ping ou un traceroute en cours"
+   },
+   {
+    "cmd": "Ctrl+A / Ctrl+E",
+    "mode": "",
+    "desc": "Début / fin de ligne"
+   },
+   {
+    "cmd": "no <commande>",
+    "mode": "",
+    "desc": "Annule une commande précédemment saisie"
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "title": "Configuration de base d'un équipement",
+  "rows": [
+   {
+    "cmd": "hostname S1",
+    "mode": "(config)#",
+    "desc": "Nommer l'équipement, visible dans l'invite"
+   },
+   {
+    "cmd": "no ip domain-lookup",
+    "mode": "(config)#",
+    "desc": "Éviter d'attendre 30 s après une faute de frappe"
+   },
+   {
+    "cmd": "enable secret classe",
+    "mode": "(config)#",
+    "desc": "Mot de passe du mode privilégié, haché"
+   },
+   {
+    "cmd": "enable password cisco",
+    "mode": "(config)#",
+    "desc": "Même chose mais en clair, à éviter"
+   },
+   {
+    "cmd": "service password-encryption",
+    "mode": "(config)#",
+    "desc": "Chiffre les mots de passe en clair (algorithme faible)"
+   },
+   {
+    "cmd": "security passwords min-length 8",
+    "mode": "(config)#",
+    "desc": "Impose une longueur minimale"
+   },
+   {
+    "cmd": "banner motd #Texte#",
+    "mode": "(config)#",
+    "desc": "Message affiché avant connexion"
+   },
+   {
+    "cmd": "password cisco",
+    "mode": "(config-line)#",
+    "desc": "Mot de passe de la ligne"
+   },
+   {
+    "cmd": "login",
+    "mode": "(config-line)#",
+    "desc": "Sans elle, le mot de passe n'est jamais demandé"
+   },
+   {
+    "cmd": "login local",
+    "mode": "(config-line)#",
+    "desc": "Authentifie avec la base username locale"
+   },
+   {
+    "cmd": "logging synchronous",
+    "mode": "(config-line)#",
+    "desc": "Empêche les messages console de couper ta saisie"
+   },
+   {
+    "cmd": "exec-timeout 5 0",
+    "mode": "(config-line)#",
+    "desc": "Déconnexion après 5 min d'inactivité"
+   },
+   {
+    "cmd": "username admin secret MotDePasse",
+    "mode": "(config)#",
+    "desc": "Crée un compte local, requis pour SSH"
+   },
+   {
+    "cmd": "login block-for 120 attempts 3 within 60",
+    "mode": "(config)#",
+    "desc": "Bloque après 3 échecs, contre la force brute"
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "title": "Interfaces",
+  "rows": [
+   {
+    "cmd": "ip address 192.168.10.1 255.255.255.0",
+    "mode": "(config-if)#",
+    "desc": "Adresse IPv4 de l'interface"
+   },
+   {
+    "cmd": "ipv6 address 2001:db8:acad:1::1/64",
+    "mode": "(config-if)#",
+    "desc": "Adresse IPv6 globale"
+   },
+   {
+    "cmd": "ipv6 address fe80::1 link-local",
+    "mode": "(config-if)#",
+    "desc": "Adresse link-local, sert de passerelle IPv6"
+   },
+   {
+    "cmd": "ipv6 address 2001:db8:1::/64 eui-64",
+    "mode": "(config-if)#",
+    "desc": "Identifiant d'interface généré depuis la MAC"
+   },
+   {
+    "cmd": "no shutdown",
+    "mode": "(config-if)#",
+    "desc": "Active l'interface. Désactivée par défaut sur un routeur"
+   },
+   {
+    "cmd": "description LAN administratif",
+    "mode": "(config-if)#",
+    "desc": "Libellé, purement documentaire"
+   },
+   {
+    "cmd": "clock rate 128000",
+    "mode": "(config-if)#",
+    "desc": "Horloge d'une liaison série, côté DCE uniquement"
+   },
+   {
+    "cmd": "ip address dhcp",
+    "mode": "(config-if)#",
+    "desc": "Le routeur devient client DHCP (lien fournisseur)"
+   },
+   {
+    "cmd": "ipv6 unicast-routing",
+    "mode": "(config)#",
+    "desc": "Active le routage IPv6 et l'émission des RA"
+   },
+   {
+    "cmd": "interface vlan 99",
+    "mode": "(config)#",
+    "desc": "Crée l'interface virtuelle d'administration"
+   },
+   {
+    "cmd": "ip address 192.168.99.2 255.255.255.0",
+    "mode": "(config-if)#",
+    "desc": "Adresse d'administration du commutateur"
+   },
+   {
+    "cmd": "no shutdown",
+    "mode": "(config-if)#",
+    "desc": "Active la SVI"
+   },
+   {
+    "cmd": "ip default-gateway 192.168.99.1",
+    "mode": "(config)#",
+    "desc": "Sortie du commutateur. N'existe pas sur un routeur"
+   },
+   {
+    "cmd": "duplex full / speed 1000",
+    "mode": "(config-if)#",
+    "desc": "Forcer duplex et débit (à faire des deux côtés)"
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "title": "Sauvegarder et remettre à zéro",
+  "rows": [
+   {
+    "cmd": "copy running-config startup-config",
+    "mode": "R#",
+    "desc": "Sauvegarde : RAM vers NVRAM. Sans elle tout est perdu au reboot"
+   },
+   {
+    "cmd": "write memory (wr)",
+    "mode": "R#",
+    "desc": "Raccourci équivalent"
+   },
+   {
+    "cmd": "copy running-config tftp:",
+    "mode": "R#",
+    "desc": "Sauvegarde vers un serveur TFTP"
+   },
+   {
+    "cmd": "copy tftp: running-config",
+    "mode": "R#",
+    "desc": "Restaure depuis un serveur TFTP"
+   },
+   {
+    "cmd": "erase startup-config",
+    "mode": "R#",
+    "desc": "Efface la configuration de démarrage"
+   },
+   {
+    "cmd": "delete flash:vlan.dat",
+    "mode": "S#",
+    "desc": "Efface les VLAN. Obligatoire en plus de erase pour un vrai reset"
+   },
+   {
+    "cmd": "reload",
+    "mode": "R#",
+    "desc": "Redémarre l'équipement"
+   },
+   {
+    "cmd": "show flash:",
+    "mode": "R#",
+    "desc": "Contenu de la mémoire flash"
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "title": "Vérifier : les commandes show à connaître par cœur",
+  "rows": [
+   {
+    "cmd": "show ip interface brief",
+    "mode": "",
+    "desc": "Vue d'ensemble : IP et état de toutes les interfaces. Toujours la première"
+   },
+   {
+    "cmd": "show ipv6 interface brief",
+    "mode": "",
+    "desc": "Idem en IPv6"
+   },
+   {
+    "cmd": "show interfaces",
+    "mode": "",
+    "desc": "Détail d'une interface : duplex, débit, compteurs d'erreurs"
+   },
+   {
+    "cmd": "show interfaces status",
+    "mode": "",
+    "desc": "Vue compacte : connected, notconnect, err-disabled"
+   },
+   {
+    "cmd": "show interfaces Gi0/1 counters errors",
+    "mode": "",
+    "desc": "Compteurs CRC et erreurs d'entrée"
+   },
+   {
+    "cmd": "show ip route",
+    "mode": "",
+    "desc": "Table de routage"
+   },
+   {
+    "cmd": "show ip route 192.168.20.50",
+    "mode": "",
+    "desc": "Quelle route serait choisie pour cette adresse précise"
+   },
+   {
+    "cmd": "show ip route static",
+    "mode": "",
+    "desc": "Uniquement les routes statiques"
+   },
+   {
+    "cmd": "show ipv6 route",
+    "mode": "",
+    "desc": "Table de routage IPv6"
+   },
+   {
+    "cmd": "show running-config",
+    "mode": "",
+    "desc": "Configuration active, en RAM"
+   },
+   {
+    "cmd": "show startup-config",
+    "mode": "",
+    "desc": "Configuration de démarrage, en NVRAM"
+   },
+   {
+    "cmd": "show version",
+    "mode": "",
+    "desc": "Modèle, version d'IOS, mémoire, registre de configuration"
+   },
+   {
+    "cmd": "show ip arp",
+    "mode": "",
+    "desc": "Cache ARP"
+   },
+   {
+    "cmd": "show ipv6 neighbors",
+    "mode": "",
+    "desc": "Table de voisinage IPv6"
+   },
+   {
+    "cmd": "show mac address-table",
+    "mode": "",
+    "desc": "Associations MAC / port d'un commutateur"
+   },
+   {
+    "cmd": "show cdp neighbors",
+    "mode": "",
+    "desc": "Voisins Cisco directement connectés"
+   },
+   {
+    "cmd": "show cdp neighbors detail",
+    "mode": "",
+    "desc": "Idem plus l'adresse IP et la version d'IOS du voisin"
+   },
+   {
+    "cmd": "show protocols",
+    "mode": "",
+    "desc": "État des protocoles de couche 3 par interface"
+   },
+   {
+    "cmd": "show running-config \\",
+    "mode": "include ip address",
+    "desc": "Ne garde que les lignes contenant le motif"
+   },
+   {
+    "cmd": "show running-config \\",
+    "mode": "section interface",
+    "desc": "Ne garde que les blocs correspondants"
+   },
+   {
+    "cmd": "show ip route \\",
+    "mode": "begin Gateway",
+    "desc": "Affiche à partir de la première correspondance"
+   },
+   {
+    "cmd": "show ip interface brief \\",
+    "mode": "exclude unassigned",
+    "desc": "Retire les lignes contenant le motif"
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "title": "Tester la connectivité",
+  "rows": [
+   {
+    "cmd": "ping 192.168.20.10",
+    "mode": "R#",
+    "desc": "Test simple, part avec l'IP de l'interface de sortie"
+   },
+   {
+    "cmd": "ping 192.168.20.10 source Gi0/0/0",
+    "mode": "R#",
+    "desc": "Test depuis le LAN : vérifie aussi la route de retour"
+   },
+   {
+    "cmd": "ping 192.168.20.10 repeat 100 size 1500",
+    "mode": "R#",
+    "desc": "Test en volume, pour mesurer"
+   },
+   {
+    "cmd": "ping (puis répondre aux questions)",
+    "mode": "R#",
+    "desc": "Ping étendu, permet de tout paramétrer"
+   },
+   {
+    "cmd": "traceroute 192.168.20.10",
+    "mode": "R#",
+    "desc": "Chemin saut par saut, localise où ça bloque"
+   },
+   {
+    "cmd": "ping 2001:db8:acad:2::10",
+    "mode": "R#",
+    "desc": "Ping IPv6"
+   }
+  ]
+ },
+ {
+  "n": 8,
+  "title": "Commandes côté hôte",
+  "rows": [
+   {
+    "cmd": "ipconfig",
+    "mode": "",
+    "desc": "IP, masque, passerelle"
+   },
+   {
+    "cmd": "ipconfig /all",
+    "mode": "",
+    "desc": "Ajoute MAC, DNS, bail DHCP"
+   },
+   {
+    "cmd": "ipconfig /release puis /renew",
+    "mode": "",
+    "desc": "Libère puis redemande un bail DHCP"
+   },
+   {
+    "cmd": "ipconfig /displaydns / /flushdns",
+    "mode": "",
+    "desc": "Affiche / vide le cache DNS"
+   },
+   {
+    "cmd": "arp -a",
+    "mode": "",
+    "desc": "Cache ARP"
+   },
+   {
+    "cmd": "arp -d *",
+    "mode": "",
+    "desc": "Vide le cache ARP (administrateur)"
+   },
+   {
+    "cmd": "ping -t <ip>",
+    "mode": "",
+    "desc": "Ping continu, Ctrl+C pour arrêter"
+   },
+   {
+    "cmd": "tracert <ip>",
+    "mode": "",
+    "desc": "Chemin saut par saut"
+   },
+   {
+    "cmd": "pathping <ip>",
+    "mode": "",
+    "desc": "Combine ping et tracert"
+   },
+   {
+    "cmd": "nslookup www.site.com",
+    "mode": "",
+    "desc": "Résolution DNS"
+   },
+   {
+    "cmd": "nslookup -type=MX site.com",
+    "mode": "",
+    "desc": "Enregistrement MX d'un domaine"
+   },
+   {
+    "cmd": "netstat -an",
+    "mode": "",
+    "desc": "Connexions et ports en écoute"
+   },
+   {
+    "cmd": "netstat -ano \\",
+    "mode": "findstr :443",
+    "desc": "Qui utilise un port donné"
+   },
+   {
+    "cmd": "netsh wlan show interfaces",
+    "mode": "",
+    "desc": "SSID, BSSID, canal, débit, sécurité"
+   },
+   {
+    "cmd": "netsh wlan show networks mode=bssid",
+    "mode": "",
+    "desc": "Réseaux sans fil visibles et leurs canaux"
+   },
+   {
+    "cmd": "getmac /v",
+    "mode": "",
+    "desc": "Adresses MAC des cartes"
+   },
+   {
+    "cmd": "ip -br addr",
+    "mode": "",
+    "desc": "Adresses de toutes les interfaces"
+   },
+   {
+    "cmd": "ip route",
+    "mode": "",
+    "desc": "Table de routage"
+   },
+   {
+    "cmd": "ip neigh",
+    "mode": "",
+    "desc": "Table ARP et voisinage IPv6"
+   },
+   {
+    "cmd": "ss -tulpn",
+    "mode": "",
+    "desc": "Sockets TCP et UDP en écoute"
+   },
+   {
+    "cmd": "dig www.site.com / dig site.com MX",
+    "mode": "",
+    "desc": "Résolution DNS"
+   },
+   {
+    "cmd": "traceroute <ip> / mtr <ip>",
+    "mode": "",
+    "desc": "Chemin et qualité du chemin"
+   },
+   {
+    "cmd": "iw dev wlan0 link",
+    "mode": "",
+    "desc": "État de la liaison sans fil"
+   }
+  ]
+ },
+ {
+  "n": 9,
+  "title": "VLAN et trunks",
+  "rows": [
+   {
+    "cmd": "vlan 10",
+    "mode": "S(config)#",
+    "desc": "Crée le VLAN 10"
+   },
+   {
+    "cmd": "name Administration",
+    "mode": "S(config-vlan)#",
+    "desc": "Le nomme"
+   },
+   {
+    "cmd": "no vlan 20",
+    "mode": "S(config)#",
+    "desc": "Le supprime. Ses ports deviennent orphelins"
+   },
+   {
+    "cmd": "switchport mode access",
+    "mode": "S(config-if)#",
+    "desc": "Déclare le port en accès. Requis avant port-security"
+   },
+   {
+    "cmd": "switchport access vlan 10",
+    "mode": "S(config-if)#",
+    "desc": "Affecte le port au VLAN 10"
+   },
+   {
+    "cmd": "switchport voice vlan 150",
+    "mode": "S(config-if)#",
+    "desc": "VLAN voix pour un téléphone IP"
+   },
+   {
+    "cmd": "switchport mode trunk",
+    "mode": "S(config-if)#",
+    "desc": "Déclare le port en trunk"
+   },
+   {
+    "cmd": "switchport trunk native vlan 99",
+    "mode": "S(config-if)#",
+    "desc": "VLAN natif. Doit être identique des deux côtés"
+   },
+   {
+    "cmd": "switchport trunk allowed vlan 10,20,99",
+    "mode": "S(config-if)#",
+    "desc": "Limite les VLAN qui traversent le trunk"
+   },
+   {
+    "cmd": "switchport nonegotiate",
+    "mode": "S(config-if)#",
+    "desc": "Coupe DTP. Empêche le saut de VLAN"
+   },
+   {
+    "cmd": "show vlan brief",
+    "mode": "S#",
+    "desc": "Liste les VLAN et les ports affectés"
+   },
+   {
+    "cmd": "show interfaces trunk",
+    "mode": "S#",
+    "desc": "Trunks actifs, VLAN natif, VLAN autorisés"
+   },
+   {
+    "cmd": "show interfaces Fa0/1 switchport",
+    "mode": "S#",
+    "desc": "Mode et VLAN d'un port précis"
+   }
+  ]
+ },
+ {
+  "n": 10,
+  "title": "Routage inter-VLAN",
+  "rows": [
+   {
+    "cmd": "no shutdown sur l'interface physique",
+    "mode": "R(config-if)#",
+    "desc": "Les sous-interfaces héritent de son état"
+   },
+   {
+    "cmd": "interface Gi0/0/1.10",
+    "mode": "R(config)#",
+    "desc": "Crée la sous-interface du VLAN 10"
+   },
+   {
+    "cmd": "encapsulation dot1Q 10",
+    "mode": "R(config-subif)#",
+    "desc": "Étiquette 802.1Q. À taper AVANT l'adresse"
+   },
+   {
+    "cmd": "encapsulation dot1Q 99 native",
+    "mode": "R(config-subif)#",
+    "desc": "Sous-interface du VLAN natif, mot-clé obligatoire"
+   },
+   {
+    "cmd": "ip address 192.168.10.1 255.255.255.0",
+    "mode": "R(config-subif)#",
+    "desc": "Passerelle des postes du VLAN 10"
+   },
+   {
+    "cmd": "show vlans",
+    "mode": "R#",
+    "desc": "Trafic par sous-interface"
+   },
+   {
+    "cmd": "ip routing",
+    "mode": "MLS(config)#",
+    "desc": "Active le routage. Sans elle rien ne route"
+   },
+   {
+    "cmd": "interface vlan 10",
+    "mode": "MLS(config)#",
+    "desc": "Crée la SVI du VLAN 10"
+   },
+   {
+    "cmd": "ip address 192.168.10.1 255.255.255.0",
+    "mode": "MLS(config-if)#",
+    "desc": "Passerelle du VLAN"
+   },
+   {
+    "cmd": "no switchport",
+    "mode": "MLS(config-if)#",
+    "desc": "Transforme un port L2 en port routé L3"
+   }
+  ]
+ },
+ {
+  "n": 11,
+  "title": "STP",
+  "rows": [
+   {
+    "cmd": "spanning-tree mode rapid-pvst",
+    "mode": "S(config)#",
+    "desc": "Active Rapid PVST+, recommandé par Cisco"
+   },
+   {
+    "cmd": "spanning-tree vlan 10 root primary",
+    "mode": "S(config)#",
+    "desc": "Force ce commutateur comme racine du VLAN 10"
+   },
+   {
+    "cmd": "spanning-tree vlan 10 root secondary",
+    "mode": "S(config)#",
+    "desc": "Le désigne comme racine de secours"
+   },
+   {
+    "cmd": "spanning-tree vlan 10 priority 24576",
+    "mode": "S(config)#",
+    "desc": "Priorité manuelle, multiple de 4096 obligatoire"
+   },
+   {
+    "cmd": "spanning-tree portfast",
+    "mode": "S(config-if)#",
+    "desc": "Port d'accès directement en forwarding. Jamais vers un switch"
+   },
+   {
+    "cmd": "spanning-tree bpduguard enable",
+    "mode": "S(config-if)#",
+    "desc": "Désactive le port s'il reçoit une BPDU"
+   },
+   {
+    "cmd": "spanning-tree portfast default",
+    "mode": "S(config)#",
+    "desc": "PortFast sur tous les ports d'accès"
+   },
+   {
+    "cmd": "spanning-tree portfast bpduguard default",
+    "mode": "S(config)#",
+    "desc": "BPDU Guard partout où PortFast est actif"
+   },
+   {
+    "cmd": "show spanning-tree",
+    "mode": "S#",
+    "desc": "Racine, rôles et états des ports"
+   },
+   {
+    "cmd": "show spanning-tree vlan 10",
+    "mode": "S#",
+    "desc": "Idem pour un VLAN précis"
+   },
+   {
+    "cmd": "show spanning-tree summary",
+    "mode": "S#",
+    "desc": "Vue d'ensemble par VLAN"
+   }
+  ]
+ },
+ {
+  "n": 12,
+  "title": "EtherChannel",
+  "rows": [
+   {
+    "cmd": "channel-group 1 mode active",
+    "mode": "S(config-if-range)#",
+    "desc": "LACP actif (standard ouvert)"
+   },
+   {
+    "cmd": "channel-group 1 mode passive",
+    "mode": "S(config-if-range)#",
+    "desc": "LACP passif, ne négocie pas de lui-même"
+   },
+   {
+    "cmd": "channel-group 1 mode desirable",
+    "mode": "S(config-if-range)#",
+    "desc": "PAgP actif (Cisco)"
+   },
+   {
+    "cmd": "channel-group 1 mode auto",
+    "mode": "S(config-if-range)#",
+    "desc": "PAgP passif"
+   },
+   {
+    "cmd": "channel-group 1 mode on",
+    "mode": "S(config-if-range)#",
+    "desc": "Force sans négociation, des deux côtés"
+   },
+   {
+    "cmd": "interface port-channel 1",
+    "mode": "S(config)#",
+    "desc": "C'est ici qu'on configure trunk et VLAN, pas sur les physiques"
+   },
+   {
+    "cmd": "show etherchannel summary",
+    "mode": "S#",
+    "desc": "État de l'agrégat : (P) participe, (I) indépendant"
+   },
+   {
+    "cmd": "show etherchannel port-channel",
+    "mode": "S#",
+    "desc": "Détail des membres"
+   }
+  ]
+ },
+ {
+  "n": 13,
+  "title": "DHCPv4",
+  "rows": [
+   {
+    "cmd": "ip dhcp excluded-address 192.168.10.1 192.168.10.9",
+    "mode": "R(config)#",
+    "desc": "Réserve les adresses statiques. À faire AVANT le pool"
+   },
+   {
+    "cmd": "ip dhcp pool LAN-10",
+    "mode": "R(config)#",
+    "desc": "Crée un pool et entre dans son sous-mode"
+   },
+   {
+    "cmd": "network 192.168.10.0 255.255.255.0",
+    "mode": "(dhcp-config)#",
+    "desc": "Plage distribuée"
+   },
+   {
+    "cmd": "default-router 192.168.10.1",
+    "mode": "(dhcp-config)#",
+    "desc": "Passerelle transmise aux clients"
+   },
+   {
+    "cmd": "dns-server 192.168.10.5",
+    "mode": "(dhcp-config)#",
+    "desc": "Serveur DNS transmis"
+   },
+   {
+    "cmd": "domain-name exemple.local",
+    "mode": "(dhcp-config)#",
+    "desc": "Nom de domaine transmis"
+   },
+   {
+    "cmd": "lease 3",
+    "mode": "(dhcp-config)#",
+    "desc": "Durée du bail en jours"
+   },
+   {
+    "cmd": "ip helper-address 192.168.100.10",
+    "mode": "R(config-if)#",
+    "desc": "Relais DHCP. Sur l'interface CÔTÉ CLIENTS"
+   },
+   {
+    "cmd": "show ip dhcp binding",
+    "mode": "R#",
+    "desc": "Baux réellement attribués"
+   },
+   {
+    "cmd": "show ip dhcp pool",
+    "mode": "R#",
+    "desc": "Utilisation du pool"
+   },
+   {
+    "cmd": "show ip dhcp conflict",
+    "mode": "R#",
+    "desc": "Conflits d'adresses détectés"
+   },
+   {
+    "cmd": "no service dhcp",
+    "mode": "R(config)#",
+    "desc": "Désactive le service DHCP"
+   }
+  ]
+ },
+ {
+  "n": 14,
+  "title": "IPv6 : SLAAC et DHCPv6",
+  "rows": [
+   {
+    "cmd": "ipv6 unicast-routing",
+    "mode": "R(config)#",
+    "desc": "Sans elle, aucun RA n'est émis et rien ne route"
+   },
+   {
+    "cmd": "ipv6 dhcp pool NOM",
+    "mode": "R(config)#",
+    "desc": "Crée un pool DHCPv6"
+   },
+   {
+    "cmd": "dns-server 2001:db8:acad:1::5",
+    "mode": "(config-dhcpv6)#",
+    "desc": "DNS distribué"
+   },
+   {
+    "cmd": "address prefix 2001:db8:acad:1::/64",
+    "mode": "(config-dhcpv6)#",
+    "desc": "Adresses distribuées (mode avec état seulement)"
+   },
+   {
+    "cmd": "ipv6 dhcp server NOM",
+    "mode": "R(config-if)#",
+    "desc": "Attache le pool à l'interface"
+   },
+   {
+    "cmd": "ipv6 nd other-config-flag",
+    "mode": "R(config-if)#",
+    "desc": "Met O à 1 : DHCPv6 sans état (DNS seulement)"
+   },
+   {
+    "cmd": "ipv6 nd managed-config-flag",
+    "mode": "R(config-if)#",
+    "desc": "Met M à 1 : DHCPv6 avec état (tout)"
+   },
+   {
+    "cmd": "ipv6 nd prefix 2001:db8:1::/64 no-autoconfig",
+    "mode": "R(config-if)#",
+    "desc": "Met A à 0, requis en mode avec état"
+   },
+   {
+    "cmd": "ipv6 dhcp relay destination 2001:db8:100::10",
+    "mode": "R(config-if)#",
+    "desc": "Relais DHCPv6"
+   },
+   {
+    "cmd": "show ipv6 dhcp pool / binding",
+    "mode": "R#",
+    "desc": "État du pool et des attributions"
+   },
+   {
+    "cmd": "show ipv6 interface Gi0/0/0",
+    "mode": "R#",
+    "desc": "Dit quelle méthode est annoncée aux hôtes"
+   }
+  ]
+ },
+ {
+  "n": 15,
+  "title": "HSRP",
+  "rows": [
+   {
+    "cmd": "standby version 2",
+    "mode": "R(config-if)#",
+    "desc": "Version 2 du protocole"
+   },
+   {
+    "cmd": "standby 1 ip 192.168.10.1",
+    "mode": "R(config-if)#",
+    "desc": "Adresse IP virtuelle : la passerelle des postes"
+   },
+   {
+    "cmd": "standby 1 priority 150",
+    "mode": "R(config-if)#",
+    "desc": "Priorité, 100 par défaut, le plus grand gagne"
+   },
+   {
+    "cmd": "standby 1 preempt",
+    "mode": "R(config-if)#",
+    "desc": "Sans elle, un routeur réparé ne reprend jamais la main"
+   },
+   {
+    "cmd": "standby 1 track Gi0/0/1 60",
+    "mode": "R(config-if)#",
+    "desc": "Baisse la priorité si le lien de sortie tombe"
+   },
+   {
+    "cmd": "show standby brief",
+    "mode": "R#",
+    "desc": "Qui est actif, qui est standby, IP virtuelle"
+   },
+   {
+    "cmd": "show standby",
+    "mode": "R#",
+    "desc": "Détail complet"
+   }
+  ]
+ },
+ {
+  "n": 16,
+  "title": "Sécurité du commutateur",
+  "rows": [
+   {
+    "cmd": "switchport mode access",
+    "mode": "S(config-if)#",
+    "desc": "Obligatoire avant toute commande port-security"
+   },
+   {
+    "cmd": "switchport port-security",
+    "mode": "S(config-if)#",
+    "desc": "Active la sécurité des ports"
+   },
+   {
+    "cmd": "switchport port-security maximum 2",
+    "mode": "S(config-if)#",
+    "desc": "Nombre de MAC autorisées (1 par défaut)"
+   },
+   {
+    "cmd": "switchport port-security mac-address sticky",
+    "mode": "S(config-if)#",
+    "desc": "Apprend puis écrit les MAC dans la config"
+   },
+   {
+    "cmd": "switchport port-security violation restrict",
+    "mode": "S(config-if)#",
+    "desc": "Ignore et journalise. protect = muet, shutdown = défaut"
+   },
+   {
+    "cmd": "show port-security",
+    "mode": "S#",
+    "desc": "Vue d'ensemble"
+   },
+   {
+    "cmd": "show port-security interface Fa0/1",
+    "mode": "S#",
+    "desc": "État et compteur de violations d'un port"
+   },
+   {
+    "cmd": "show interfaces status err-disabled",
+    "mode": "S#",
+    "desc": "Ports désactivés par violation"
+   },
+   {
+    "cmd": "shutdown puis no shutdown",
+    "mode": "S(config-if)#",
+    "desc": "Seule façon de réactiver un port err-disabled"
+   },
+   {
+    "cmd": "ip dhcp snooping",
+    "mode": "S(config)#",
+    "desc": "Active le snooping globalement"
+   },
+   {
+    "cmd": "ip dhcp snooping vlan 10,20",
+    "mode": "S(config)#",
+    "desc": "Sur les VLAN concernés"
+   },
+   {
+    "cmd": "ip dhcp snooping trust",
+    "mode": "S(config-if)#",
+    "desc": "Port de confiance : celui du vrai serveur"
+   },
+   {
+    "cmd": "ip dhcp snooping limit rate 6",
+    "mode": "S(config-if)#",
+    "desc": "Limite le débit de messages DHCP"
+   },
+   {
+    "cmd": "show ip dhcp snooping binding",
+    "mode": "S#",
+    "desc": "Base IP / MAC / VLAN / port"
+   },
+   {
+    "cmd": "ip arp inspection vlan 10,20",
+    "mode": "S(config)#",
+    "desc": "DAI. Exige le DHCP Snooping actif d'abord"
+   },
+   {
+    "cmd": "ip arp inspection trust",
+    "mode": "S(config-if)#",
+    "desc": "Port exempté de vérification ARP"
+   },
+   {
+    "cmd": "show ip arp inspection",
+    "mode": "S#",
+    "desc": "État du DAI"
+   }
+  ]
+ },
+ {
+  "n": 17,
+  "title": "SSH et durcissement",
+  "rows": [
+   {
+    "cmd": "hostname R1",
+    "mode": "(config)#",
+    "desc": "Prérequis 1 de la clé RSA"
+   },
+   {
+    "cmd": "ip domain-name exemple.local",
+    "mode": "(config)#",
+    "desc": "Prérequis 2 de la clé RSA"
+   },
+   {
+    "cmd": "username admin secret MotDePasse",
+    "mode": "(config)#",
+    "desc": "Compte local pour SSH"
+   },
+   {
+    "cmd": "crypto key generate rsa modulus 1024",
+    "mode": "(config)#",
+    "desc": "Génère la paire de clés"
+   },
+   {
+    "cmd": "ip ssh version 2",
+    "mode": "(config)#",
+    "desc": "Force la version 2"
+   },
+   {
+    "cmd": "transport input ssh",
+    "mode": "(config-line)#",
+    "desc": "C'est ELLE qui interdit Telnet, pas les clés"
+   },
+   {
+    "cmd": "login local",
+    "mode": "(config-line)#",
+    "desc": "Authentifie contre la base locale"
+   },
+   {
+    "cmd": "no ip http server",
+    "mode": "(config)#",
+    "desc": "Coupe le serveur web d'administration"
+   },
+   {
+    "cmd": "no cdp enable",
+    "mode": "(config-if)#",
+    "desc": "Coupe CDP sur une interface exposée"
+   },
+   {
+    "cmd": "no cdp run",
+    "mode": "(config)#",
+    "desc": "Coupe CDP partout"
+   },
+   {
+    "cmd": "show ip ssh",
+    "mode": "R#",
+    "desc": "Version et paramètres SSH"
+   },
+   {
+    "cmd": "show ssh",
+    "mode": "R#",
+    "desc": "Sessions SSH actives"
+   }
+  ]
+ },
+ {
+  "n": 18,
+  "title": "Routage statique",
+  "rows": [
+   {
+    "cmd": "ip route 192.168.20.0 255.255.255.0 192.168.100.2",
+    "mode": "R(config)#",
+    "desc": "Route par saut suivant"
+   },
+   {
+    "cmd": "ip route 192.168.20.0 255.255.255.0 Serial0/1/0",
+    "mode": "R(config)#",
+    "desc": "Par interface de sortie, point à point uniquement"
+   },
+   {
+    "cmd": "ip route 192.168.20.0 255.255.255.0 Gi0/0/1 192.168.100.2",
+    "mode": "R(config)#",
+    "desc": "Entièrement spécifiée, recommandée sur Ethernet"
+   },
+   {
+    "cmd": "ip route 0.0.0.0 0.0.0.0 192.168.100.2",
+    "mode": "R(config)#",
+    "desc": "Route par défaut"
+   },
+   {
+    "cmd": "ip route 192.168.20.0 255.255.255.0 192.168.200.2 200",
+    "mode": "R(config)#",
+    "desc": "Route flottante : distance 200, sert de secours"
+   },
+   {
+    "cmd": "no ip route 192.168.20.0 255.255.255.0 192.168.100.2",
+    "mode": "R(config)#",
+    "desc": "Supprime une route"
+   },
+   {
+    "cmd": "ipv6 route 2001:db8:acad:2::/64 2001:db8:acad:100::2",
+    "mode": "R(config)#",
+    "desc": "Route statique IPv6"
+   },
+   {
+    "cmd": "ipv6 route 2001:db8:2::/64 Gi0/0/1 fe80::2",
+    "mode": "R(config)#",
+    "desc": "Interface obligatoire avec un saut suivant link-local"
+   },
+   {
+    "cmd": "ipv6 route ::/0 2001:db8:acad:100::2",
+    "mode": "R(config)#",
+    "desc": "Route par défaut IPv6"
+   }
+  ]
+ },
+ {
+  "n": 20,
+  "title": "Dépannage : symptôme vers commande",
+  "rows": [
+   {
+    "cmd": "Symptôme",
+    "mode": "Première commande",
+    "desc": "Cause la plus probable"
+   },
+   {
+    "cmd": "Réseau absent de la table de routage",
+    "mode": "show ip interface brief",
+    "desc": "no shutdown oublié"
+   },
+   {
+    "cmd": "Interface administratively down",
+    "mode": "—",
+    "desc": "no shutdown"
+   },
+   {
+    "cmd": "Interface série up/down",
+    "mode": "show interfaces Se0/1/0",
+    "desc": "clock rate manquant côté DCE"
+   },
+   {
+    "cmd": "Route dans la config mais pas dans la table",
+    "mode": "show ip interface brief",
+    "desc": "Interface down, ou saut suivant injoignable"
+   },
+   {
+    "cmd": "Ping aller OK, pas de réponse",
+    "mode": "traceroute",
+    "desc": "Route de retour manquante"
+   },
+   {
+    "cmd": "« Hôte de destination inaccessible »",
+    "mode": "show ip route",
+    "desc": "Routage : un routeur ne sait pas où aller"
+   },
+   {
+    "cmd": "Ping par IP OK, par nom KO",
+    "mode": "nslookup",
+    "desc": "DNS"
+   },
+   {
+    "cmd": "Poste en 169.254.x.x",
+    "mode": "show ip dhcp pool",
+    "desc": "DHCP injoignable, ou relais manquant"
+   },
+   {
+    "cmd": "Mot de passe jamais demandé",
+    "mode": "show running-config",
+    "desc": "login oublié sur la ligne"
+   },
+   {
+    "cmd": "Deux VLAN ne communiquent pas",
+    "mode": "show ip route sur R1",
+    "desc": "Routage inter-VLAN absent ou incomplet"
+   },
+   {
+    "cmd": "Un seul VLAN passe le trunk",
+    "mode": "show interfaces trunk",
+    "desc": "Port en access, ou VLAN absent de allowed"
+   },
+   {
+    "cmd": "Port en err-disabled",
+    "mode": "show port-security interface",
+    "desc": "Violation : shutdown puis no shutdown"
+   },
+   {
+    "cmd": "Lien lent, late collisions",
+    "mode": "show interfaces status",
+    "desc": "Duplex différent aux deux bouts"
+   },
+   {
+    "cmd": "Agrégat qui ne monte pas",
+    "mode": "show etherchannel summary",
+    "desc": "Deux modes passifs, ou paramètres divergents"
+   },
+   {
+    "cmd": "Hôte IPv6 avec seulement une FE80::",
+    "mode": "show ipv6 interface",
+    "desc": "ipv6 unicast-routing oublié"
+   },
+   {
+    "cmd": "Configuration perdue au redémarrage",
+    "mode": "—",
+    "desc": "copy running-config startup-config oublié"
+   },
+   {
+    "cmd": "VLAN toujours là après erase startup-config",
+    "mode": "—",
+    "desc": "delete flash:vlan.dat"
+   }
+  ]
+ }
+]

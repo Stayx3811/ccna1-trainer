@@ -1,0 +1,6253 @@
+{
+ "sources": [
+  {
+   "key": "b1",
+   "label": "Bilan 1",
+   "title": "Bases du réseau et communications",
+   "modules": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "key": "b2",
+   "label": "Bilan 2",
+   "title": "Couche physique et Ethernet",
+   "modules": [
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "key": "b3",
+   "label": "Bilan 3",
+   "title": "Couche réseau et routeur",
+   "modules": [
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "key": "b4",
+   "label": "Bilan 4",
+   "title": "Adressage IPv4, IPv6 et ICMP",
+   "modules": [
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "key": "b5",
+   "label": "Bilan 5",
+   "title": "Transport et applications",
+   "modules": [
+    14,
+    15
+   ]
+  },
+  {
+   "key": "b6",
+   "label": "Bilan 6",
+   "title": "Sécurité et petit réseau",
+   "modules": [
+    16,
+    17
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "m01-01",
+   "src": "b1",
+   "num": "1",
+   "q": "Lequel de ces équipements est un périphérique final ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Une imprimante réseau"
+    },
+    {
+     "l": "b",
+     "t": "Un commutateur"
+    },
+    {
+     "l": "c",
+     "t": "Un routeur"
+    },
+    {
+     "l": "d",
+     "t": "Un point d'accès Wi-Fi"
+    }
+   ],
+   "ans": [
+    "a"
+   ],
+   "exp": "Un périphérique final est la source ou la destination d'un message. Commutateur, routeur et point d'accès ne font que le transmettre.",
+   "mod": 1,
+   "mods": [
+    1
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m01-02",
+   "src": "b1",
+   "num": "2",
+   "q": "Quel réseau relie des sites éloignés en passant par un opérateur ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "LAN"
+    },
+    {
+     "l": "b",
+     "t": "WAN"
+    },
+    {
+     "l": "c",
+     "t": "WLAN"
+    },
+    {
+     "l": "d",
+     "t": "PAN"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Le WAN couvre une grande zone et s'appuie en général sur les liaisons d'un opérateur. Le LAN reste dans un bâtiment ou un campus.",
+   "mod": 1,
+   "mods": [
+    1
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m01-03",
+   "src": "b1",
+   "num": "3",
+   "q": "Un fournisseur doit consulter les stocks d'une entreprise sans accéder à son réseau interne. Que faut-il lui ouvrir ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "L'intranet"
+    },
+    {
+     "l": "b",
+     "t": "Un extranet"
+    },
+    {
+     "l": "c",
+     "t": "Le LAN des serveurs"
+    },
+    {
+     "l": "d",
+     "t": "Le Wi-Fi des employés"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "L'extranet donne à des personnes extérieures autorisées un accès limité. L'intranet est réservé aux membres de l'organisation.",
+   "mod": 1,
+   "mods": [
+    1
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m01-04",
+   "src": "b1",
+   "num": "4",
+   "q": "Un schéma indique « commutateur S2, baie 3, salle B12, port Gi0/1 ». De quel type de topologie s'agit-il ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Physique"
+    },
+    {
+     "l": "b",
+     "t": "Logique"
+    },
+    {
+     "l": "c",
+     "t": "Hybride"
+    },
+    {
+     "l": "d",
+     "t": "Maillée"
+    }
+   ],
+   "ans": [
+    "a"
+   ],
+   "exp": "L'emplacement et le câblage sont des informations physiques. Une topologie logique montre les adresses, les réseaux et les noms d'interfaces.",
+   "mod": 1,
+   "mods": [
+    1
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m01-05",
+   "src": "b1",
+   "num": "5",
+   "q": "Un lien tombe et le trafic passe par un autre chemin sans que les utilisateurs s'en aperçoivent. Quelle caractéristique du réseau est à l'œuvre ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "L'évolutivité"
+    },
+    {
+     "l": "b",
+     "t": "La qualité de service"
+    },
+    {
+     "l": "c",
+     "t": "La tolérance aux pannes"
+    },
+    {
+     "l": "d",
+     "t": "La sécurité"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "Elle repose sur la redondance : plusieurs chemins vers la même destination.",
+   "mod": 1,
+   "mods": [
+    1
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m01-06",
+   "src": "b1",
+   "num": "6",
+   "q": "Pendant une sauvegarde, la voix sur IP est hachée. Quel mécanisme faut-il mettre en place ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "La commutation de circuits"
+    },
+    {
+     "l": "b",
+     "t": "La qualité de service (QoS)"
+    },
+    {
+     "l": "c",
+     "t": "Le chiffrement des appels"
+    },
+    {
+     "l": "d",
+     "t": "Une seconde adresse IP par téléphone"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "La QoS fait passer en priorité les flux sensibles au délai. La sauvegarde peut attendre, pas la voix.",
+   "mod": 1,
+   "mods": [
+    1
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m01-07",
+   "src": "b1",
+   "num": "7",
+   "q": "Quelles sont les DEUX affirmations exactes sur un réseau à commutation de paquets ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Les paquets d'un même message peuvent suivre des chemins différents"
+    },
+    {
+     "l": "b",
+     "t": "Un circuit est réservé avant l'envoi des données"
+    },
+    {
+     "l": "c",
+     "t": "Une panne sur un chemin n'interrompt pas forcément l'échange"
+    },
+    {
+     "l": "d",
+     "t": "Les paquets arrivent toujours dans l'ordre d'envoi"
+    }
+   ],
+   "ans": [
+    "a",
+    "c"
+   ],
+   "exp": "Chaque paquet est acheminé séparément. Réserver un circuit est le propre de la commutation de circuits, et l'ordre d'arrivée n'est pas garanti.",
+   "mod": 1,
+   "mods": [
+    1
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m01-08",
+   "src": "b1",
+   "num": "8",
+   "q": "Quels sont les DEUX éléments attendus d'un réseau évolutif ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "On peut ajouter des utilisateurs sans dégrader le service des autres"
+    },
+    {
+     "l": "b",
+     "t": "Sa conception suit des normes et des protocoles acceptés"
+    },
+    {
+     "l": "c",
+     "t": "Tous les équipements viennent du même fabricant"
+    },
+    {
+     "l": "d",
+     "t": "Chaque hôte possède une adresse publique"
+    }
+   ],
+   "ans": [
+    "a",
+    "b"
+   ],
+   "exp": "L'évolutivité consiste à grandir sans tout refaire. Les normes le permettent, quel que soit le fabricant.",
+   "mod": 1,
+   "mods": [
+    1
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m02-01",
+   "src": "b1",
+   "num": "1",
+   "q": "Quelle invite correspond au mode d'exécution privilégié ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "`Switch>`"
+    },
+    {
+     "l": "b",
+     "t": "`Switch#`"
+    },
+    {
+     "l": "c",
+     "t": "`Switch(config)#`"
+    },
+    {
+     "l": "d",
+     "t": "`Switch(config-if)#`"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Le caractère `#` seul indique le mode privilégié. `>` est le mode utilisateur.",
+   "mod": 2,
+   "mods": [
+    2
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m02-02",
+   "src": "b1",
+   "num": "2",
+   "q": "Quelle commande enregistre la configuration en cours pour qu'elle survive à un redémarrage ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "`show startup-config`"
+    },
+    {
+     "l": "b",
+     "t": "`copy running-config startup-config`"
+    },
+    {
+     "l": "c",
+     "t": "`copy startup-config running-config`"
+    },
+    {
+     "l": "d",
+     "t": "`reload`"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "La configuration active est en RAM. La copie dans la NVRAM la conserve.",
+   "mod": 2,
+   "mods": [
+    2
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m02-03",
+   "src": "b1",
+   "num": "3",
+   "q": "Que fait la touche Tab dans l'interface en ligne de commande ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Elle affiche l'aide"
+    },
+    {
+     "l": "b",
+     "t": "Elle rappelle la commande précédente"
+    },
+    {
+     "l": "c",
+     "t": "Elle complète une commande commencée"
+    },
+    {
+     "l": "d",
+     "t": "Elle quitte le mode de configuration"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "L'aide s'affiche avec `?`, et la commande précédente revient avec la flèche haut.",
+   "mod": 2,
+   "mods": [
+    2
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m02-04",
+   "src": "b1",
+   "num": "4",
+   "q": "Quelle commande protège l'accès au mode privilégié avec un mot de passe haché ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "`enable password`"
+    },
+    {
+     "l": "b",
+     "t": "`enable secret`"
+    },
+    {
+     "l": "c",
+     "t": "`service password-encryption`"
+    },
+    {
+     "l": "d",
+     "t": "`login local`"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "`enable password` stocke le mot de passe en clair. `service password-encryption` ne fait que le brouiller.",
+   "mod": 2,
+   "mods": [
+    2
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m02-05",
+   "src": "b1",
+   "num": "5",
+   "q": "Pourquoi donner une adresse IP à l'interface VLAN 1 d'un commutateur ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Pour qu'il puisse transmettre des trames"
+    },
+    {
+     "l": "b",
+     "t": "Pour créer un domaine de diffusion par port"
+    },
+    {
+     "l": "c",
+     "t": "Pour l'administrer à distance"
+    },
+    {
+     "l": "d",
+     "t": "Pour qu'il attribue des adresses aux postes"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "Un commutateur de couche 2 transmet sans adresse IP. L'interface virtuelle ne sert qu'à le joindre pour l'administrer.",
+   "mod": 2,
+   "mods": [
+    2
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m02-06",
+   "src": "b1",
+   "num": "6",
+   "q": "Un administrateur tape `password bleu42` sur la ligne console, mais aucun mot de passe n'est demandé à la connexion. Que manque-t-il ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "`enable secret`"
+    },
+    {
+     "l": "b",
+     "t": "`login`"
+    },
+    {
+     "l": "c",
+     "t": "`no shutdown`"
+    },
+    {
+     "l": "d",
+     "t": "`exec-timeout`"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "`password` définit le mot de passe, `login` demande de le vérifier.",
+   "mod": 2,
+   "mods": [
+    2
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m02-07",
+   "src": "b1",
+   "num": "7",
+   "q": "Vous avez tout configuré sur un commutateur neuf, puis une coupure de courant survient avant toute sauvegarde. Que trouvez-vous au redémarrage ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "La configuration, car elle est en mémoire flash"
+    },
+    {
+     "l": "b",
+     "t": "Un commutateur sans configuration"
+    },
+    {
+     "l": "c",
+     "t": "Seulement les mots de passe"
+    },
+    {
+     "l": "d",
+     "t": "La configuration, mais avec les interfaces éteintes"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "La configuration en cours est en RAM, une mémoire vidée à chaque coupure.",
+   "mod": 2,
+   "mods": [
+    2
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m02-08",
+   "src": "b1",
+   "num": "8",
+   "q": "Quelles DEUX conditions faut-il pour administrer un commutateur depuis un autre réseau ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Une adresse IP sur une interface virtuelle active"
+    },
+    {
+     "l": "b",
+     "t": "Une passerelle par défaut"
+    },
+    {
+     "l": "c",
+     "t": "Un serveur DHCP dans le même VLAN"
+    },
+    {
+     "l": "d",
+     "t": "La commande `ip routing`"
+    }
+   ],
+   "ans": [
+    "a",
+    "b"
+   ],
+   "exp": "La passerelle permet au commutateur de répondre à une adresse qui n'est pas dans son réseau.",
+   "mod": 2,
+   "mods": [
+    2
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m03-01",
+   "src": "b1",
+   "num": "1",
+   "q": "Combien de couches compte le modèle TCP/IP ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "3"
+    },
+    {
+     "l": "b",
+     "t": "4"
+    },
+    {
+     "l": "c",
+     "t": "5"
+    },
+    {
+     "l": "d",
+     "t": "7"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Application, transport, Internet et accès réseau. Le modèle OSI en compte 7.",
+   "mod": 3,
+   "mods": [
+    3
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m03-02",
+   "src": "b1",
+   "num": "2",
+   "q": "À quelle couche OSI travaille un routeur quand il choisit un chemin ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Couche 2"
+    },
+    {
+     "l": "b",
+     "t": "Couche 3"
+    },
+    {
+     "l": "c",
+     "t": "Couche 4"
+    },
+    {
+     "l": "d",
+     "t": "Couche 7"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Le choix se fait avec l'adresse IP de destination, une information de couche 3.",
+   "mod": 3,
+   "mods": [
+    3
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m03-03",
+   "src": "b1",
+   "num": "3",
+   "q": "Que devient un segment quand il descend à la couche réseau ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Une trame"
+    },
+    {
+     "l": "b",
+     "t": "Un paquet"
+    },
+    {
+     "l": "c",
+     "t": "Une suite de bits"
+    },
+    {
+     "l": "d",
+     "t": "Un datagramme UDP"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "La couche réseau ajoute un en-tête IP au segment : l'ensemble s'appelle un paquet.",
+   "mod": 3,
+   "mods": [
+    3
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m03-04",
+   "src": "b1",
+   "num": "4",
+   "q": "Un paquet traverse trois routeurs. Que deviennent les adresses de destination ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Les adresses IP et MAC changent à chaque routeur"
+    },
+    {
+     "l": "b",
+     "t": "Aucune ne change"
+    },
+    {
+     "l": "c",
+     "t": "L'adresse MAC change à chaque saut, l'adresse IP reste la même"
+    },
+    {
+     "l": "d",
+     "t": "L'adresse IP change à chaque saut, l'adresse MAC reste la même"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "L'adresse IP désigne la destination finale. L'adresse MAC ne sert qu'à atteindre l'équipement suivant. Sans NAT, l'adresse IP ne bouge pas.",
+   "mod": 3,
+   "mods": [
+    3
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m03-05",
+   "src": "b1",
+   "num": "5",
+   "q": "Quelles couches OSI la couche application de TCP/IP regroupe-t-elle ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Transport, session et présentation"
+    },
+    {
+     "l": "b",
+     "t": "Session, présentation et application"
+    },
+    {
+     "l": "c",
+     "t": "Réseau et transport"
+    },
+    {
+     "l": "d",
+     "t": "Présentation et application seulement"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Les couches 5, 6 et 7 du modèle OSI correspondent à la seule couche application de TCP/IP.",
+   "mod": 3,
+   "mods": [
+    3
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m03-06",
+   "src": "b1",
+   "num": "6",
+   "q": "Quel est l'intérêt de découper un long message en plusieurs segments ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Le message devient confidentiel"
+    },
+    {
+     "l": "b",
+     "t": "Plusieurs échanges peuvent se partager la même liaison, et seul un morceau perdu est renvoyé"
+    },
+    {
+     "l": "c",
+     "t": "Le nombre total d'octets transmis diminue"
+    },
+    {
+     "l": "d",
+     "t": "Les adresses MAC ne sont plus nécessaires"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "C'est la segmentation avec multiplexage. Le total transmis augmente même un peu, à cause des en-têtes.",
+   "mod": 3,
+   "mods": [
+    3
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m03-07",
+   "src": "b1",
+   "num": "7",
+   "q": "Dans quel ordre un serveur web encapsule-t-il une page avant de l'envoyer ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Données, paquet, segment, trame, bits"
+    },
+    {
+     "l": "b",
+     "t": "Segment, données, trame, paquet, bits"
+    },
+    {
+     "l": "c",
+     "t": "Données, segment, paquet, trame, bits"
+    },
+    {
+     "l": "d",
+     "t": "Données, segment, trame, paquet, bits"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "On descend les couches : application, transport, réseau, liaison, physique.",
+   "mod": 3,
+   "mods": [
+    3
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m03-08",
+   "src": "b1",
+   "num": "8",
+   "q": "Un hôte envoie un paquet vers un autre réseau. Quelles sont les DEUX adresses de destination dans la trame qui quitte sa carte ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "L'adresse MAC de la passerelle par défaut"
+    },
+    {
+     "l": "b",
+     "t": "L'adresse MAC du serveur distant"
+    },
+    {
+     "l": "c",
+     "t": "L'adresse IP du serveur distant"
+    },
+    {
+     "l": "d",
+     "t": "L'adresse IP de la passerelle par défaut"
+    }
+   ],
+   "ans": [
+    "a",
+    "c"
+   ],
+   "exp": "La trame va jusqu'à la passerelle, le paquet va jusqu'au serveur.",
+   "mod": 3,
+   "mods": [
+    3
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m04-01",
+   "src": "b2",
+   "num": "1",
+   "q": "Quel support est insensible aux perturbations électromagnétiques ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Paire torsadée non blindée"
+    },
+    {
+     "l": "b",
+     "t": "Câble coaxial"
+    },
+    {
+     "l": "c",
+     "t": "Fibre optique"
+    },
+    {
+     "l": "d",
+     "t": "Ondes radio"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "La fibre transporte de la lumière, que les champs électriques ne perturbent pas.",
+   "mod": 4,
+   "mods": [
+    4
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m04-02",
+   "src": "b2",
+   "num": "2",
+   "q": "Quel connecteur termine un câble à paires torsadées Ethernet ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "LC"
+    },
+    {
+     "l": "b",
+     "t": "SC"
+    },
+    {
+     "l": "c",
+     "t": "RJ-45"
+    },
+    {
+     "l": "d",
+     "t": "BNC"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "LC et SC équipent les fibres, BNC les câbles coaxiaux.",
+   "mod": 4,
+   "mods": [
+    4
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m04-03",
+   "src": "b2",
+   "num": "3",
+   "q": "À quoi sert la torsion des paires dans un câble UTP ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "À rendre le câble plus souple"
+    },
+    {
+     "l": "b",
+     "t": "À annuler une partie des perturbations entre les fils"
+    },
+    {
+     "l": "c",
+     "t": "À augmenter la longueur maximale à 500 m"
+    },
+    {
+     "l": "d",
+     "t": "À transporter l'alimentation"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Les deux fils d'une paire portent des signaux opposés : torsadés, leurs champs se compensent.",
+   "mod": 4,
+   "mods": [
+    4
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m04-04",
+   "src": "b2",
+   "num": "4",
+   "q": "Quelle longueur maximale respecter pour une liaison Ethernet en cuivre entre un poste et un commutateur ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "55 m"
+    },
+    {
+     "l": "b",
+     "t": "100 m"
+    },
+    {
+     "l": "c",
+     "t": "185 m"
+    },
+    {
+     "l": "d",
+     "t": "550 m"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "100 m cordons compris. Au-delà, on ajoute un commutateur ou on passe à la fibre.",
+   "mod": 4,
+   "mods": [
+    4
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m04-05",
+   "src": "b2",
+   "num": "5",
+   "q": "Deux bâtiments sont distants de 8 km. Quel support choisir ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "UTP catégorie 6A"
+    },
+    {
+     "l": "b",
+     "t": "Fibre multimode"
+    },
+    {
+     "l": "c",
+     "t": "Fibre monomode"
+    },
+    {
+     "l": "d",
+     "t": "Wi-Fi 5 GHz avec l'antenne d'origine"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "La monomode utilise un laser et un cœur très fin : elle porte sur des kilomètres. La multimode se limite à quelques centaines de mètres.",
+   "mod": 4,
+   "mods": [
+    4
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m04-06",
+   "src": "b2",
+   "num": "6",
+   "q": "Une liaison affiche 1 Gbit/s, mais un fichier se copie à 700 Mbit/s de données réelles. Comment s'appelle cette dernière valeur ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "La bande passante"
+    },
+    {
+     "l": "b",
+     "t": "La latence"
+    },
+    {
+     "l": "c",
+     "t": "Le débit utile"
+    },
+    {
+     "l": "d",
+     "t": "L'atténuation"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "Le débit utile ne compte que les données de l'utilisateur, sans les en-têtes, les accusés de réception ni les retransmissions.",
+   "mod": 4,
+   "mods": [
+    4
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m04-07",
+   "src": "b2",
+   "num": "7",
+   "q": "Vous branchez deux commutateurs anciens sans Auto-MDIX. Quel câble utiliser ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Un câble droit"
+    },
+    {
+     "l": "b",
+     "t": "Un câble croisé"
+    },
+    {
+     "l": "c",
+     "t": "Un câble console"
+    },
+    {
+     "l": "d",
+     "t": "Une jarretière optique"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Deux équipements du même type demandent un câble croisé. L'Auto-MDIX, présent sur le matériel récent, rend le choix automatique.",
+   "mod": 4,
+   "mods": [
+    4
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m04-08",
+   "src": "b2",
+   "num": "8",
+   "q": "Quels sont les DEUX facteurs qui réduisent la portée d'un point d'accès Wi-Fi ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Les murs épais"
+    },
+    {
+     "l": "b",
+     "t": "Un four à micro-ondes proche, sur la bande des 2,4 GHz"
+    },
+    {
+     "l": "c",
+     "t": "Le nombre d'adresses MAC enregistrées"
+    },
+    {
+     "l": "d",
+     "t": "La longueur du mot de passe"
+    }
+   ],
+   "ans": [
+    "a",
+    "b"
+   ],
+   "exp": "Les matériaux absorbent les ondes, et certains appareils émettent sur les mêmes fréquences.",
+   "mod": 4,
+   "mods": [
+    4
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m05-01",
+   "src": "b2",
+   "num": "1",
+   "q": "Combien de bits contient une adresse IPv4 ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "8"
+    },
+    {
+     "l": "b",
+     "t": "16"
+    },
+    {
+     "l": "c",
+     "t": "32"
+    },
+    {
+     "l": "d",
+     "t": "128"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "Quatre octets de 8 bits. Une adresse IPv6 en compte 128.",
+   "mod": 5,
+   "mods": [
+    5
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m05-02",
+   "src": "b2",
+   "num": "2",
+   "q": "Quelle est la plus grande valeur d'un octet ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "128"
+    },
+    {
+     "l": "b",
+     "t": "254"
+    },
+    {
+     "l": "c",
+     "t": "255"
+    },
+    {
+     "l": "d",
+     "t": "256"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "Huit bits à 1 : 128 + 64 + 32 + 16 + 8 + 4 + 2 + 1 = 255.",
+   "mod": 5,
+   "mods": [
+    5
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m05-03",
+   "src": "b2",
+   "num": "3",
+   "q": "Combien de bits représente un chiffre hexadécimal ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "2"
+    },
+    {
+     "l": "b",
+     "t": "4"
+    },
+    {
+     "l": "c",
+     "t": "8"
+    },
+    {
+     "l": "d",
+     "t": "16"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Un chiffre hexadécimal a 16 valeurs possibles, soit 2 puissance 4.",
+   "mod": 5,
+   "mods": [
+    5
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m05-04",
+   "src": "b2",
+   "num": "4",
+   "q": "Quelle valeur ne peut PAS figurer dans un masque de sous-réseau ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "192"
+    },
+    {
+     "l": "b",
+     "t": "224"
+    },
+    {
+     "l": "c",
+     "t": "230"
+    },
+    {
+     "l": "d",
+     "t": "252"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "Un masque est une suite de 1 puis une suite de 0. 230 s'écrit `11100110`, où les 1 ne se suivent pas.",
+   "mod": 5,
+   "mods": [
+    5
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m05-05",
+   "src": "b2",
+   "num": "5",
+   "q": "Quel est l'intérêt de la notation hexadécimale pour les adresses MAC et IPv6 ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Elle chiffre l'adresse"
+    },
+    {
+     "l": "b",
+     "t": "Elle raccourcit l'écriture : un chiffre pour quatre bits"
+    },
+    {
+     "l": "c",
+     "t": "Elle évite les conversions"
+    },
+    {
+     "l": "d",
+     "t": "Elle double le nombre d'adresses"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "La valeur est la même, seule l'écriture change.",
+   "mod": 5,
+   "mods": [
+    5
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m05-06",
+   "src": "b2",
+   "num": "6",
+   "q": "Quel est le résultat du ET logique entre `11001010` et `11110000` ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "`11111010`"
+    },
+    {
+     "l": "b",
+     "t": "`11000000`"
+    },
+    {
+     "l": "c",
+     "t": "`00111010`"
+    },
+    {
+     "l": "d",
+     "t": "`00001010`"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Un bit du résultat vaut 1 seulement si les deux bits valent 1. C'est ainsi qu'un hôte calcule son adresse réseau.",
+   "mod": 5,
+   "mods": [
+    5
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m05-07",
+   "src": "b2",
+   "num": "7",
+   "q": "Une adresse MAC commence par `A4`. Quelle est sa valeur en décimal ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "104"
+    },
+    {
+     "l": "b",
+     "t": "154"
+    },
+    {
+     "l": "c",
+     "t": "164"
+    },
+    {
+     "l": "d",
+     "t": "174"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "A vaut 10 : 10 × 16 + 4 = 164.",
+   "mod": 5,
+   "mods": [
+    5
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m05-08",
+   "src": "b2",
+   "num": "8",
+   "q": "Combien de valeurs différentes peut-on écrire avec 12 bits ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "1024"
+    },
+    {
+     "l": "b",
+     "t": "2048"
+    },
+    {
+     "l": "c",
+     "t": "4096"
+    },
+    {
+     "l": "d",
+     "t": "8192"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "2 puissance 12 = 4096. C'est par exemple la taille du champ qui numérote les VLAN.",
+   "mod": 5,
+   "mods": [
+    5
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m05-09",
+   "src": "b2",
+   "num": "9",
+   "q": "Quelle est la valeur décimale de `00101111` ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "39"
+    },
+    {
+     "l": "b",
+     "t": "46"
+    },
+    {
+     "l": "c",
+     "t": "15"
+    },
+    {
+     "l": "d",
+     "t": "47"
+    }
+   ],
+   "ans": [
+    "d"
+   ],
+   "exp": "32 + 8 + 4 + 2 + 1 = 47.",
+   "mod": 5,
+   "mods": [
+    5
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m05-10",
+   "src": "b2",
+   "num": "10",
+   "q": "Quelle est la valeur décimale de `01100010` ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "98"
+    },
+    {
+     "l": "b",
+     "t": "99"
+    },
+    {
+     "l": "c",
+     "t": "106"
+    },
+    {
+     "l": "d",
+     "t": "66"
+    }
+   ],
+   "ans": [
+    "a"
+   ],
+   "exp": "64 + 32 + 2 = 98.",
+   "mod": 5,
+   "mods": [
+    5
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m05-11",
+   "src": "b2",
+   "num": "11",
+   "q": "Quelle est la valeur décimale de `10010001` ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "177"
+    },
+    {
+     "l": "b",
+     "t": "153"
+    },
+    {
+     "l": "c",
+     "t": "145"
+    },
+    {
+     "l": "d",
+     "t": "144"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "128 + 16 + 1 = 145.",
+   "mod": 5,
+   "mods": [
+    5
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m05-12",
+   "src": "b2",
+   "num": "12",
+   "q": "Quelle est la valeur décimale de `10010100` ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "156"
+    },
+    {
+     "l": "b",
+     "t": "180"
+    },
+    {
+     "l": "c",
+     "t": "149"
+    },
+    {
+     "l": "d",
+     "t": "148"
+    }
+   ],
+   "ans": [
+    "d"
+   ],
+   "exp": "128 + 16 + 4 = 148.",
+   "mod": 5,
+   "mods": [
+    5
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m05-13",
+   "src": "b2",
+   "num": "13",
+   "q": "Comment s'écrit 132 en binaire sur 8 bits ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "`10000100`"
+    },
+    {
+     "l": "b",
+     "t": "`10000110`"
+    },
+    {
+     "l": "c",
+     "t": "`10000000`"
+    },
+    {
+     "l": "d",
+     "t": "`10010100`"
+    }
+   ],
+   "ans": [
+    "a"
+   ],
+   "exp": "On retire les puissances de 2 de la plus grande à la plus petite : 128 + 4 = 132.",
+   "mod": 5,
+   "mods": [
+    5
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m05-14",
+   "src": "b2",
+   "num": "14",
+   "q": "Comment s'écrit 19 en binaire sur 8 bits ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "`00010011`"
+    },
+    {
+     "l": "b",
+     "t": "`00010111`"
+    },
+    {
+     "l": "c",
+     "t": "`00000011`"
+    },
+    {
+     "l": "d",
+     "t": "`00010001`"
+    }
+   ],
+   "ans": [
+    "a"
+   ],
+   "exp": "On retire les puissances de 2 de la plus grande à la plus petite : 16 + 2 + 1 = 19.",
+   "mod": 5,
+   "mods": [
+    5
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m05-15",
+   "src": "b2",
+   "num": "15",
+   "q": "Comment s'écrit 225 en binaire sur 8 bits ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "`11100001`"
+    },
+    {
+     "l": "b",
+     "t": "`11110001`"
+    },
+    {
+     "l": "c",
+     "t": "`11100011`"
+    },
+    {
+     "l": "d",
+     "t": "`11100101`"
+    }
+   ],
+   "ans": [
+    "a"
+   ],
+   "exp": "On retire les puissances de 2 de la plus grande à la plus petite : 128 + 64 + 32 + 1 = 225.",
+   "mod": 5,
+   "mods": [
+    5
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m05-16",
+   "src": "b2",
+   "num": "16",
+   "q": "Quelle est la valeur décimale de l'octet hexadécimal `FC` ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "207"
+    },
+    {
+     "l": "b",
+     "t": "236"
+    },
+    {
+     "l": "c",
+     "t": "253"
+    },
+    {
+     "l": "d",
+     "t": "252"
+    }
+   ],
+   "ans": [
+    "d"
+   ],
+   "exp": "F vaut 15 et C vaut 12 : 15 × 16 + 12 = 252.",
+   "mod": 5,
+   "mods": [
+    5
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m05-17",
+   "src": "b2",
+   "num": "17",
+   "q": "Quelle est la valeur décimale de l'octet hexadécimal `AE` ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "234"
+    },
+    {
+     "l": "b",
+     "t": "174"
+    },
+    {
+     "l": "c",
+     "t": "158"
+    },
+    {
+     "l": "d",
+     "t": "175"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "A vaut 10 et E vaut 14 : 10 × 16 + 14 = 174.",
+   "mod": 5,
+   "mods": [
+    5
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m05-18",
+   "src": "b2",
+   "num": "18",
+   "q": "Quelle est la valeur décimale de l'octet hexadécimal `DD` ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "215"
+    },
+    {
+     "l": "b",
+     "t": "205"
+    },
+    {
+     "l": "c",
+     "t": "221"
+    },
+    {
+     "l": "d",
+     "t": "222"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "D vaut 13 et D vaut 13 : 13 × 16 + 13 = 221.",
+   "mod": 5,
+   "mods": [
+    5
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m06-01",
+   "src": "b2",
+   "num": "1",
+   "q": "Quelle sous-couche de la couche 2 gère l'accès au support et l'adressage physique ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "LLC"
+    },
+    {
+     "l": "b",
+     "t": "MAC"
+    },
+    {
+     "l": "c",
+     "t": "IP"
+    },
+    {
+     "l": "d",
+     "t": "TCP"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "LLC fait le lien avec la couche réseau, MAC s'occupe du support et des adresses.",
+   "mod": 6,
+   "mods": [
+    6
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m06-02",
+   "src": "b2",
+   "num": "2",
+   "q": "À quoi sert le champ de fin d'une trame, le FCS ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "À indiquer la destination"
+    },
+    {
+     "l": "b",
+     "t": "À numéroter la trame"
+    },
+    {
+     "l": "c",
+     "t": "À détecter les erreurs de transmission"
+    },
+    {
+     "l": "d",
+     "t": "À chiffrer les données"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "Le récepteur refait le calcul. Si le résultat diffère, il rejette la trame.",
+   "mod": 6,
+   "mods": [
+    6
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m06-03",
+   "src": "b2",
+   "num": "3",
+   "q": "Quel mode permet d'émettre et de recevoir en même temps ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Semi-duplex"
+    },
+    {
+     "l": "b",
+     "t": "Duplex intégral"
+    },
+    {
+     "l": "c",
+     "t": "Simplex"
+    },
+    {
+     "l": "d",
+     "t": "Multiplex"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Le duplex intégral supprime les collisions sur une liaison entre deux équipements.",
+   "mod": 6,
+   "mods": [
+    6
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m06-04",
+   "src": "b2",
+   "num": "4",
+   "q": "Quelle méthode d'accès les réseaux Wi-Fi utilisent-ils ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "CSMA/CD"
+    },
+    {
+     "l": "b",
+     "t": "CSMA/CA"
+    },
+    {
+     "l": "c",
+     "t": "Passage de jeton"
+    },
+    {
+     "l": "d",
+     "t": "Aucune, le support n'est pas partagé"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Une station radio ne peut pas écouter pendant qu'elle émet : elle évite les collisions au lieu de les détecter.",
+   "mod": 6,
+   "mods": [
+    6
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m06-05",
+   "src": "b2",
+   "num": "5",
+   "q": "Pourquoi une trame est-elle reconstruite à chaque routeur ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Pour réduire sa taille"
+    },
+    {
+     "l": "b",
+     "t": "Parce que chaque liaison a son propre format et ses propres adresses de couche 2"
+    },
+    {
+     "l": "c",
+     "t": "Pour changer l'adresse IP de destination"
+    },
+    {
+     "l": "d",
+     "t": "Pour recalculer le numéro de port"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Le routeur retire l'en-tête de la première liaison et en écrit un nouveau pour la suivante.",
+   "mod": 6,
+   "mods": [
+    6
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m06-06",
+   "src": "b2",
+   "num": "6",
+   "q": "Tous les postes d'un bureau sont reliés à un même commutateur. Quelle est cette topologie physique ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "En anneau"
+    },
+    {
+     "l": "b",
+     "t": "En bus"
+    },
+    {
+     "l": "c",
+     "t": "En étoile"
+    },
+    {
+     "l": "d",
+     "t": "Maillée"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "Un point central, une liaison par hôte : une panne de câble n'isole qu'un poste.",
+   "mod": 6,
+   "mods": [
+    6
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m06-07",
+   "src": "b2",
+   "num": "7",
+   "q": "Une station détecte une collision en CSMA/CD. Que fait-elle ensuite ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Elle renvoie la trame immédiatement"
+    },
+    {
+     "l": "b",
+     "t": "Elle s'arrête, envoie un signal de brouillage, puis attend un temps aléatoire"
+    },
+    {
+     "l": "c",
+     "t": "Elle demande un jeton au commutateur"
+    },
+    {
+     "l": "d",
+     "t": "Elle passe en duplex intégral"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "L'attente aléatoire évite que les deux stations reprennent au même instant.",
+   "mod": 6,
+   "mods": [
+    6
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m06-08",
+   "src": "b2",
+   "num": "8",
+   "q": "Quels DEUX organismes publient des normes de couche 2 ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "IEEE"
+    },
+    {
+     "l": "b",
+     "t": "UIT"
+    },
+    {
+     "l": "c",
+     "t": "IANA"
+    },
+    {
+     "l": "d",
+     "t": "ICANN"
+    }
+   ],
+   "ans": [
+    "a",
+    "b"
+   ],
+   "exp": "L'IEEE définit Ethernet (802.3) et le Wi-Fi (802.11), l'UIT des technologies d'accès comme le DSL. L'IANA et l'ICANN gèrent les adresses, les numéros et les noms.",
+   "mod": 6,
+   "mods": [
+    6
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m07-01",
+   "src": "b2",
+   "num": "1",
+   "q": "Combien de bits contient une adresse MAC ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "32"
+    },
+    {
+     "l": "b",
+     "t": "48"
+    },
+    {
+     "l": "c",
+     "t": "64"
+    },
+    {
+     "l": "d",
+     "t": "128"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "48 bits, soit 12 chiffres hexadécimaux.",
+   "mod": 7,
+   "mods": [
+    7
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m07-02",
+   "src": "b2",
+   "num": "2",
+   "q": "Quelle adresse un commutateur lit-il pour remplir sa table ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "L'adresse MAC source"
+    },
+    {
+     "l": "b",
+     "t": "L'adresse MAC de destination"
+    },
+    {
+     "l": "c",
+     "t": "L'adresse IP source"
+    },
+    {
+     "l": "d",
+     "t": "L'adresse IP de destination"
+    }
+   ],
+   "ans": [
+    "a"
+   ],
+   "exp": "L'expéditeur est forcément derrière le port d'arrivée : c'est ce que le commutateur retient.",
+   "mod": 7,
+   "mods": [
+    7
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m07-03",
+   "src": "b2",
+   "num": "3",
+   "q": "Quelle est l'adresse MAC de diffusion ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "`00-00-00-00-00-00`"
+    },
+    {
+     "l": "b",
+     "t": "`01-00-5E-00-00-01`"
+    },
+    {
+     "l": "c",
+     "t": "`FF-FF-FF-FF-FF-FF`"
+    },
+    {
+     "l": "d",
+     "t": "`33-33-00-00-00-01`"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "Tous les bits à 1. `01-00-5E` sert à la multidiffusion IPv4 et `33-33` à la multidiffusion IPv6.",
+   "mod": 7,
+   "mods": [
+    7
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m07-04",
+   "src": "b2",
+   "num": "4",
+   "q": "Un commutateur reçoit une trame dont la destination est absente de sa table. Que fait-il ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Il la rejette"
+    },
+    {
+     "l": "b",
+     "t": "Il la renvoie à l'expéditeur"
+    },
+    {
+     "l": "c",
+     "t": "Il l'envoie sur tous les ports sauf celui d'arrivée"
+    },
+    {
+     "l": "d",
+     "t": "Il envoie une requête ARP"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "La réponse du destinataire permettra ensuite de remplir la table.",
+   "mod": 7,
+   "mods": [
+    7
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m07-05",
+   "src": "b2",
+   "num": "5",
+   "q": "Quelle partie d'une adresse MAC identifie le fabricant ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Les 12 premiers bits"
+    },
+    {
+     "l": "b",
+     "t": "Les 24 premiers bits"
+    },
+    {
+     "l": "c",
+     "t": "Les 24 derniers bits"
+    },
+    {
+     "l": "d",
+     "t": "Les 8 derniers bits"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "C'est l'OUI, attribué par l'IEEE. Le fabricant choisit les 24 bits restants.",
+   "mod": 7,
+   "mods": [
+    7
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m07-06",
+   "src": "b2",
+   "num": "6",
+   "q": "Quelle méthode de commutation vérifie le FCS avant de transmettre ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Store-and-forward"
+    },
+    {
+     "l": "b",
+     "t": "Cut-through"
+    },
+    {
+     "l": "c",
+     "t": "Fast-forward"
+    },
+    {
+     "l": "d",
+     "t": "Fragment-free"
+    }
+   ],
+   "ans": [
+    "a"
+   ],
+   "exp": "Elle reçoit la trame entière, ce qui permet le contrôle mais ajoute un délai.",
+   "mod": 7,
+   "mods": [
+    7
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m07-07",
+   "src": "b2",
+   "num": "7",
+   "q": "Une trame de 60 octets arrive sur un commutateur. Que se passe-t-il ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Elle est complétée puis transmise"
+    },
+    {
+     "l": "b",
+     "t": "Elle est rejetée, car la taille minimale est de 64 octets"
+    },
+    {
+     "l": "c",
+     "t": "Elle est transmise normalement"
+    },
+    {
+     "l": "d",
+     "t": "Elle est fragmentée"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Une trame trop courte provient en général d'une collision. C'est l'émetteur qui ajoute du bourrage, pas le commutateur.",
+   "mod": 7,
+   "mods": [
+    7
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m07-08",
+   "src": "b2",
+   "num": "8",
+   "q": "Un poste A (port 1) écrit au poste B (port 2), qui répond. Au départ, la table est vide. Quelles DEUX entrées contient-elle à la fin ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "A sur le port 1"
+    },
+    {
+     "l": "b",
+     "t": "B sur le port 2"
+    },
+    {
+     "l": "c",
+     "t": "L'adresse de diffusion sur tous les ports"
+    },
+    {
+     "l": "d",
+     "t": "L'adresse IP de B sur le port 2"
+    }
+   ],
+   "ans": [
+    "a",
+    "b"
+   ],
+   "exp": "La première trame apprend A, la réponse apprend B. Une adresse de diffusion n'est jamais une source, donc jamais apprise.",
+   "mod": 7,
+   "mods": [
+    7
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m08-01",
+   "src": "b3",
+   "num": "1",
+   "q": "Que signifie « IP est sans connexion » ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "IP ne fonctionne pas sur Internet"
+    },
+    {
+     "l": "b",
+     "t": "Aucun échange préalable n'a lieu avant l'envoi des paquets"
+    },
+    {
+     "l": "c",
+     "t": "Les paquets n'ont pas d'adresse"
+    },
+    {
+     "l": "d",
+     "t": "Le câble peut être débranché"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Le destinataire n'est pas prévenu. C'est TCP, à la couche supérieure, qui établit une connexion.",
+   "mod": 8,
+   "mods": [
+    8
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m08-02",
+   "src": "b3",
+   "num": "2",
+   "q": "Quel champ IPv4 empêche un paquet de circuler sans fin ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Protocole"
+    },
+    {
+     "l": "b",
+     "t": "Version"
+    },
+    {
+     "l": "c",
+     "t": "TTL"
+    },
+    {
+     "l": "d",
+     "t": "Total de contrôle"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "Chaque routeur retire 1. À zéro, le paquet est supprimé.",
+   "mod": 8,
+   "mods": [
+    8
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m08-03",
+   "src": "b3",
+   "num": "3",
+   "q": "Que fait un hôte pour joindre une adresse qui n'est pas dans son réseau ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Il abandonne"
+    },
+    {
+     "l": "b",
+     "t": "Il envoie une diffusion"
+    },
+    {
+     "l": "c",
+     "t": "Il passe par la passerelle par défaut"
+    },
+    {
+     "l": "d",
+     "t": "Il demande l'adresse à un serveur DHCP"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "La passerelle est l'interface du routeur située dans le réseau de l'hôte.",
+   "mod": 8,
+   "mods": [
+    8
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m08-04",
+   "src": "b3",
+   "num": "4",
+   "q": "Quel est le nom du champ IPv6 qui remplace le TTL ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Étiquette de flux"
+    },
+    {
+     "l": "b",
+     "t": "Limite de nombre de sauts"
+    },
+    {
+     "l": "c",
+     "t": "En-tête suivant"
+    },
+    {
+     "l": "d",
+     "t": "Classe de trafic"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Le rôle est identique, seul le nom change.",
+   "mod": 8,
+   "mods": [
+    8
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m08-05",
+   "src": "b3",
+   "num": "5",
+   "q": "Quelle commande affiche la table de routage d'un routeur Cisco ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "`show ip interface brief`"
+    },
+    {
+     "l": "b",
+     "t": "`show ip route`"
+    },
+    {
+     "l": "c",
+     "t": "`show arp`"
+    },
+    {
+     "l": "d",
+     "t": "`show running-config`"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "`show ip interface brief` montre l'état et l'adresse des interfaces.",
+   "mod": 8,
+   "mods": [
+    8
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m08-06",
+   "src": "b3",
+   "num": "6",
+   "q": "Dans une table de routage, que signifie la lettre `C` ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Route configurée à la main"
+    },
+    {
+     "l": "b",
+     "t": "Réseau directement connecté"
+    },
+    {
+     "l": "c",
+     "t": "Route par défaut"
+    },
+    {
+     "l": "d",
+     "t": "Route apprise par OSPF"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "`S` indique une route statique et `O` une route OSPF.",
+   "mod": 8,
+   "mods": [
+    8
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m08-07",
+   "src": "b3",
+   "num": "7",
+   "q": "Un routeur a une route vers `10.1.0.0/16` et une autre vers `10.1.8.0/24`. Laquelle utilise-t-il pour joindre `10.1.8.20` ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "`10.1.0.0/16`, car elle couvre plus d'adresses"
+    },
+    {
+     "l": "b",
+     "t": "`10.1.8.0/24`, car son préfixe est le plus long"
+    },
+    {
+     "l": "c",
+     "t": "Les deux en alternance"
+    },
+    {
+     "l": "d",
+     "t": "Aucune, il y a un conflit"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Entre deux routes valables, le routeur prend la plus précise.",
+   "mod": 8,
+   "mods": [
+    8
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m08-08",
+   "src": "b3",
+   "num": "8",
+   "q": "Quels DEUX champs de l'en-tête IPv4 ont disparu en IPv6 ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Le total de contrôle de l'en-tête"
+    },
+    {
+     "l": "b",
+     "t": "Le décalage de fragment"
+    },
+    {
+     "l": "c",
+     "t": "L'adresse source"
+    },
+    {
+     "l": "d",
+     "t": "La version"
+    }
+   ],
+   "ans": [
+    "a",
+    "b"
+   ],
+   "exp": "L'en-tête IPv6 est plus simple : le contrôle est laissé aux autres couches, et les routeurs ne fragmentent plus.",
+   "mod": 8,
+   "mods": [
+    8
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m09-01",
+   "src": "b3",
+   "num": "1",
+   "q": "À quoi sert ARP ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "À trouver l'adresse IP d'un nom de domaine"
+    },
+    {
+     "l": "b",
+     "t": "À trouver l'adresse MAC qui correspond à une adresse IPv4"
+    },
+    {
+     "l": "c",
+     "t": "À attribuer une adresse IP"
+    },
+    {
+     "l": "d",
+     "t": "À choisir une route"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Un hôte en a besoin pour remplir l'adresse de destination de la trame.",
+   "mod": 9,
+   "mods": [
+    9
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m09-02",
+   "src": "b3",
+   "num": "2",
+   "q": "À quelle adresse MAC une requête ARP est-elle envoyée ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "À celle de la passerelle"
+    },
+    {
+     "l": "b",
+     "t": "À celle du destinataire"
+    },
+    {
+     "l": "c",
+     "t": "À l'adresse de diffusion"
+    },
+    {
+     "l": "d",
+     "t": "À une adresse de multidiffusion"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "L'adresse du destinataire est justement inconnue : on interroge tout le réseau local.",
+   "mod": 9,
+   "mods": [
+    9
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m09-03",
+   "src": "b3",
+   "num": "3",
+   "q": "Quel protocole remplace ARP en IPv6 ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "DHCPv6"
+    },
+    {
+     "l": "b",
+     "t": "NDP"
+    },
+    {
+     "l": "c",
+     "t": "IGMP"
+    },
+    {
+     "l": "d",
+     "t": "DNS"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "La découverte de voisins utilise des messages ICMPv6.",
+   "mod": 9,
+   "mods": [
+    9
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m09-04",
+   "src": "b3",
+   "num": "4",
+   "q": "Un poste veut joindre un serveur situé dans un autre réseau. Quelle adresse cherche-t-il avec ARP ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "L'adresse MAC du serveur"
+    },
+    {
+     "l": "b",
+     "t": "L'adresse MAC de sa passerelle par défaut"
+    },
+    {
+     "l": "c",
+     "t": "L'adresse MAC du commutateur"
+    },
+    {
+     "l": "d",
+     "t": "Aucune, ARP n'est pas utilisé"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Une diffusion ne traverse pas un routeur : ARP ne sert qu'à l'intérieur du réseau local.",
+   "mod": 9,
+   "mods": [
+    9
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m09-05",
+   "src": "b3",
+   "num": "5",
+   "q": "Quelle commande affiche le cache ARP d'un poste Windows ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "`arp -a`"
+    },
+    {
+     "l": "b",
+     "t": "`ipconfig /all`"
+    },
+    {
+     "l": "c",
+     "t": "`show ip arp`"
+    },
+    {
+     "l": "d",
+     "t": "`netstat -r`"
+    }
+   ],
+   "ans": [
+    "a"
+   ],
+   "exp": "`show ip arp` est la commande équivalente sur un routeur Cisco.",
+   "mod": 9,
+   "mods": [
+    9
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m09-06",
+   "src": "b3",
+   "num": "6",
+   "q": "Quel message un hôte IPv6 envoie-t-il pour demander l'adresse MAC d'un voisin ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Sollicitation de routeur (RS)"
+    },
+    {
+     "l": "b",
+     "t": "Sollicitation de voisin (NS)"
+    },
+    {
+     "l": "c",
+     "t": "Annonce de voisin (NA)"
+    },
+    {
+     "l": "d",
+     "t": "Annonce de routeur (RA)"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Le voisin répond par une annonce (NA). RS et RA concernent les routeurs.",
+   "mod": 9,
+   "mods": [
+    9
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m09-07",
+   "src": "b3",
+   "num": "7",
+   "q": "Un pirate répond aux requêtes ARP en se faisant passer pour la passerelle. Quel est le résultat ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Le réseau est coupé pour tout le monde"
+    },
+    {
+     "l": "b",
+     "t": "Le trafic des victimes passe par sa machine"
+    },
+    {
+     "l": "c",
+     "t": "Les adresses IP des victimes changent"
+    },
+    {
+     "l": "d",
+     "t": "Le commutateur bloque son port automatiquement"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "C'est l'usurpation ARP. Elle permet d'écouter ou de modifier les échanges. La bloquer demande une protection à configurer, comme l'inspection ARP dynamique.",
+   "mod": 9,
+   "mods": [
+    9
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m09-08",
+   "src": "b3",
+   "num": "8",
+   "q": "Quelles DEUX affirmations sur le cache ARP sont exactes ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Ses entrées dynamiques expirent au bout d'un certain temps"
+    },
+    {
+     "l": "b",
+     "t": "Il évite d'envoyer une requête pour chaque paquet"
+    },
+    {
+     "l": "c",
+     "t": "Il est partagé entre tous les hôtes du réseau"
+    },
+    {
+     "l": "d",
+     "t": "Il contient les adresses MAC des serveurs distants"
+    }
+   ],
+   "ans": [
+    "a",
+    "b"
+   ],
+   "exp": "Chaque hôte a le sien, limité à son réseau local. Pour une destination distante, seule la passerelle y figure.",
+   "mod": 9,
+   "mods": [
+    9
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m10-01",
+   "src": "b3",
+   "num": "1",
+   "q": "Quelle commande active une interface de routeur ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "`enable`"
+    },
+    {
+     "l": "b",
+     "t": "`ip address`"
+    },
+    {
+     "l": "c",
+     "t": "`no shutdown`"
+    },
+    {
+     "l": "d",
+     "t": "`login`"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "Sur un routeur, les interfaces sont éteintes par défaut.",
+   "mod": 10,
+   "mods": [
+    10
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m10-02",
+   "src": "b3",
+   "num": "2",
+   "q": "Dans quel mode tape-t-on `ip address` sur un routeur ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "`R1#`"
+    },
+    {
+     "l": "b",
+     "t": "`R1(config)#`"
+    },
+    {
+     "l": "c",
+     "t": "`R1(config-if)#`"
+    },
+    {
+     "l": "d",
+     "t": "`R1(config-line)#`"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "L'adresse appartient à une interface : il faut d'abord y entrer avec `interface`.",
+   "mod": 10,
+   "mods": [
+    10
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m10-03",
+   "src": "b3",
+   "num": "3",
+   "q": "Quelle commande donne en une ligne l'adresse et l'état de chaque interface ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "`show ip interface brief`"
+    },
+    {
+     "l": "b",
+     "t": "`show version`"
+    },
+    {
+     "l": "c",
+     "t": "`show ip route`"
+    },
+    {
+     "l": "d",
+     "t": "`show startup-config`"
+    }
+   ],
+   "ans": [
+    "a"
+   ],
+   "exp": "C'est la première commande à lancer en cas de panne.",
+   "mod": 10,
+   "mods": [
+    10
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m10-04",
+   "src": "b3",
+   "num": "4",
+   "q": "`show ip interface brief` affiche « administratively down ». Quelle est la cause ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Le câble est débranché"
+    },
+    {
+     "l": "b",
+     "t": "L'interface n'a pas été activée"
+    },
+    {
+     "l": "c",
+     "t": "L'adresse IP est en double"
+    },
+    {
+     "l": "d",
+     "t": "Le masque est faux"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "« Administratively » désigne une décision de l'administrateur. Un câble débranché affiche seulement « down ».",
+   "mod": 10,
+   "mods": [
+    10
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m10-05",
+   "src": "b3",
+   "num": "5",
+   "q": "À quoi sert la commande `description` sur une interface ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "À filtrer le trafic"
+    },
+    {
+     "l": "b",
+     "t": "À lui donner une adresse"
+    },
+    {
+     "l": "c",
+     "t": "À noter à quoi elle est reliée"
+    },
+    {
+     "l": "d",
+     "t": "À la renommer dans la table de routage"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "Elle n'a aucun effet sur le trafic, mais fait gagner du temps au dépannage.",
+   "mod": 10,
+   "mods": [
+    10
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m10-06",
+   "src": "b3",
+   "num": "6",
+   "q": "Quelle commande configurer sur un commutateur de couche 2 pour qu'il joigne un autre réseau ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "`ip route 0.0.0.0 0.0.0.0 192.168.1.1`"
+    },
+    {
+     "l": "b",
+     "t": "`ip default-gateway 192.168.1.1`"
+    },
+    {
+     "l": "c",
+     "t": "`default-router 192.168.1.1`"
+    },
+    {
+     "l": "d",
+     "t": "`ip address 192.168.1.1 255.255.255.0`"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "`ip route` s'utilise quand le routage est actif, et `default-router` dans une étendue DHCP.",
+   "mod": 10,
+   "mods": [
+    10
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m10-07",
+   "src": "b3",
+   "num": "7",
+   "q": "Les postes du LAN joignent la passerelle, mais pas Internet. L'interface vers l'opérateur affiche « up / down ». Où chercher ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Dans l'adressage des postes"
+    },
+    {
+     "l": "b",
+     "t": "À la couche 2 de cette liaison"
+    },
+    {
+     "l": "c",
+     "t": "Dans le serveur DNS"
+    },
+    {
+     "l": "d",
+     "t": "Dans la configuration du commutateur"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Le signal est présent (premier « up »), mais le protocole de ligne ne fonctionne pas (« down »).",
+   "mod": 10,
+   "mods": [
+    10
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m10-08",
+   "src": "b3",
+   "num": "8",
+   "q": "Quelles DEUX commandes donnent à une interface une adresse IPv6 globale et une adresse link-local choisie ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "`ipv6 address 2001:db8:5:1::1/64`"
+    },
+    {
+     "l": "b",
+     "t": "`ipv6 address fe80::1 link-local`"
+    },
+    {
+     "l": "c",
+     "t": "`ipv6 unicast-routing`"
+    },
+    {
+     "l": "d",
+     "t": "`ip address 2001:db8:5:1::1 255.255.255.0`"
+    }
+   ],
+   "ans": [
+    "a",
+    "b"
+   ],
+   "exp": "`ipv6 unicast-routing` se tape en configuration globale et active le routage, sans donner d'adresse.",
+   "mod": 10,
+   "mods": [
+    10
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m11-01",
+   "src": "b4",
+   "num": "1",
+   "q": "Laquelle de ces adresses est privée ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "172.32.0.5"
+    },
+    {
+     "l": "b",
+     "t": "172.20.0.5"
+    },
+    {
+     "l": "c",
+     "t": "192.169.1.5"
+    },
+    {
+     "l": "d",
+     "t": "11.0.0.5"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Les plages privées sont 10.0.0.0/8, 172.16.0.0/12 (jusqu'à 172.31.255.255) et 192.168.0.0/16.",
+   "mod": 11,
+   "mods": [
+    11
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m11-02",
+   "src": "b4",
+   "num": "2",
+   "q": "Que retire-t-on du nombre d'adresses d'un sous-réseau pour obtenir le nombre d'hôtes ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "L'adresse de la passerelle seulement"
+    },
+    {
+     "l": "b",
+     "t": "L'adresse réseau et l'adresse de diffusion"
+    },
+    {
+     "l": "c",
+     "t": "L'adresse du serveur DNS"
+    },
+    {
+     "l": "d",
+     "t": "Rien"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "D'où la formule 2 puissance n, moins 2.",
+   "mod": 11,
+   "mods": [
+    11
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m11-03",
+   "src": "b4",
+   "num": "3",
+   "q": "Un poste affiche l'adresse 169.254.12.7. Que s'est-il passé ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Il est relié à Internet"
+    },
+    {
+     "l": "b",
+     "t": "Il n'a reçu aucune réponse d'un serveur DHCP"
+    },
+    {
+     "l": "c",
+     "t": "Il utilise une adresse publique"
+    },
+    {
+     "l": "d",
+     "t": "Son pare-feu bloque le réseau"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Il s'est attribué une adresse de liaison locale (APIPA).",
+   "mod": 11,
+   "mods": [
+    11
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m11-04",
+   "src": "b4",
+   "num": "4",
+   "q": "Quel est l'intérêt de découper un réseau en sous-réseaux ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Augmenter le nombre total d'adresses"
+    },
+    {
+     "l": "b",
+     "t": "Réduire les domaines de diffusion et séparer les services"
+    },
+    {
+     "l": "c",
+     "t": "Se passer de routeur"
+    },
+    {
+     "l": "d",
+     "t": "Supprimer les adresses de diffusion"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Chaque découpage coûte même quelques adresses, et il faut un routeur entre les sous-réseaux.",
+   "mod": 11,
+   "mods": [
+    11
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m11-05",
+   "src": "b4",
+   "num": "5",
+   "q": "Que permet le VLSM ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Utiliser des adresses IPv6 dans un réseau IPv4"
+    },
+    {
+     "l": "b",
+     "t": "Donner à chaque sous-réseau un masque adapté à sa taille"
+    },
+    {
+     "l": "c",
+     "t": "Se passer de masque"
+    },
+    {
+     "l": "d",
+     "t": "Traduire des adresses privées"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Avec un masque unique, une liaison entre deux routeurs gaspillerait autant d'adresses qu'un grand LAN.",
+   "mod": 11,
+   "mods": [
+    11
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m11-06",
+   "src": "b4",
+   "num": "6",
+   "q": "Dans un plan VLSM, par quel sous-réseau commencer ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Le plus petit"
+    },
+    {
+     "l": "b",
+     "t": "Le plus grand"
+    },
+    {
+     "l": "c",
+     "t": "Celui de la passerelle"
+    },
+    {
+     "l": "d",
+     "t": "L'ordre n'a pas d'importance"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Commencer par le plus grand garde les blocs alignés et évite les trous.",
+   "mod": 11,
+   "mods": [
+    11
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m11-07",
+   "src": "b4",
+   "num": "7",
+   "q": "Un réseau `192.168.40.0/24` doit fournir 6 sous-réseaux de 25 hôtes. Quel masque choisir ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "/26"
+    },
+    {
+     "l": "b",
+     "t": "/27"
+    },
+    {
+     "l": "c",
+     "t": "/28"
+    },
+    {
+     "l": "d",
+     "t": "/29"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "/27 donne 8 sous-réseaux de 30 hôtes. /26 n'en donne que 4, et /28 se limite à 14 hôtes.",
+   "mod": 11,
+   "mods": [
+    11
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m11-08",
+   "src": "b4",
+   "num": "8",
+   "q": "Quelles DEUX adresses peuvent être attribuées à un hôte dans `10.4.16.64/27` ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "10.4.16.65"
+    },
+    {
+     "l": "b",
+     "t": "10.4.16.94"
+    },
+    {
+     "l": "c",
+     "t": "10.4.16.64"
+    },
+    {
+     "l": "d",
+     "t": "10.4.16.95"
+    }
+   ],
+   "ans": [
+    "a",
+    "b"
+   ],
+   "exp": "Le bloc va de .64 à .95. La première adresse désigne le réseau et la dernière la diffusion.",
+   "mod": 11,
+   "mods": [
+    11
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m11-09",
+   "src": "b4",
+   "num": "9",
+   "q": "Combien d'hôtes peut-on adresser dans un sous-réseau /22 ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "511"
+    },
+    {
+     "l": "b",
+     "t": "2046"
+    },
+    {
+     "l": "c",
+     "t": "1024"
+    },
+    {
+     "l": "d",
+     "t": "1022"
+    }
+   ],
+   "ans": [
+    "d"
+   ],
+   "exp": "Il reste 10 bits pour les hôtes : 2^10 − 2 = 1022.",
+   "mod": 11,
+   "mods": [
+    11
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m11-10",
+   "src": "b4",
+   "num": "10",
+   "q": "Combien d'hôtes peut-on adresser dans un sous-réseau /26 ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "126"
+    },
+    {
+     "l": "b",
+     "t": "64"
+    },
+    {
+     "l": "c",
+     "t": "31"
+    },
+    {
+     "l": "d",
+     "t": "62"
+    }
+   ],
+   "ans": [
+    "d"
+   ],
+   "exp": "Il reste 6 bits pour les hôtes : 2^6 − 2 = 62.",
+   "mod": 11,
+   "mods": [
+    11
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m11-11",
+   "src": "b4",
+   "num": "11",
+   "q": "Combien d'hôtes peut-on adresser dans un sous-réseau /28 ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "16"
+    },
+    {
+     "l": "b",
+     "t": "14"
+    },
+    {
+     "l": "c",
+     "t": "7"
+    },
+    {
+     "l": "d",
+     "t": "30"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Il reste 4 bits pour les hôtes : 2^4 − 2 = 14.",
+   "mod": 11,
+   "mods": [
+    11
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m11-12",
+   "src": "b4",
+   "num": "12",
+   "q": "Combien d'hôtes peut-on adresser dans un sous-réseau /29 ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "3"
+    },
+    {
+     "l": "b",
+     "t": "8"
+    },
+    {
+     "l": "c",
+     "t": "6"
+    },
+    {
+     "l": "d",
+     "t": "14"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "Il reste 3 bits pour les hôtes : 2^3 − 2 = 6.",
+   "mod": 11,
+   "mods": [
+    11
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m11-13",
+   "src": "b4",
+   "num": "13",
+   "q": "Quel masque correspond à /20 ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "255.255.240.0"
+    },
+    {
+     "l": "b",
+     "t": "255.255.248.0"
+    },
+    {
+     "l": "c",
+     "t": "255.255.252.0"
+    },
+    {
+     "l": "d",
+     "t": "255.255.224.0"
+    }
+   ],
+   "ans": [
+    "a"
+   ],
+   "exp": "20 bits à 1 à partir de la gauche : 255.255.240.0.",
+   "mod": 11,
+   "mods": [
+    11
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m11-14",
+   "src": "b4",
+   "num": "14",
+   "q": "Quel masque correspond à /23 ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "255.255.255.128"
+    },
+    {
+     "l": "b",
+     "t": "255.255.252.0"
+    },
+    {
+     "l": "c",
+     "t": "255.255.255.0"
+    },
+    {
+     "l": "d",
+     "t": "255.255.254.0"
+    }
+   ],
+   "ans": [
+    "d"
+   ],
+   "exp": "23 bits à 1 à partir de la gauche : 255.255.254.0.",
+   "mod": 11,
+   "mods": [
+    11
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m11-15",
+   "src": "b4",
+   "num": "15",
+   "q": "Quel masque correspond à /25 ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "255.255.255.224"
+    },
+    {
+     "l": "b",
+     "t": "255.255.255.0"
+    },
+    {
+     "l": "c",
+     "t": "255.255.255.128"
+    },
+    {
+     "l": "d",
+     "t": "255.255.255.192"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "25 bits à 1 à partir de la gauche : 255.255.255.128.",
+   "mod": 11,
+   "mods": [
+    11
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m11-16",
+   "src": "b4",
+   "num": "16",
+   "q": "Quel masque correspond à /27 ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "255.255.255.248"
+    },
+    {
+     "l": "b",
+     "t": "255.255.255.224"
+    },
+    {
+     "l": "c",
+     "t": "255.255.255.192"
+    },
+    {
+     "l": "d",
+     "t": "255.255.255.240"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "27 bits à 1 à partir de la gauche : 255.255.255.224.",
+   "mod": 11,
+   "mods": [
+    11
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m11-17",
+   "src": "b4",
+   "num": "17",
+   "q": "À quel sous-réseau appartient l'hôte 10.12.188.156/19 ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "10.12.176.0"
+    },
+    {
+     "l": "b",
+     "t": "10.12.192.0"
+    },
+    {
+     "l": "c",
+     "t": "10.12.160.0"
+    },
+    {
+     "l": "d",
+     "t": "10.12.128.0"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "Les blocs /19 avancent de 32 dans l'octet 3. Celui-ci va de 10.12.160.0 à 10.12.191.255.",
+   "mod": 11,
+   "mods": [
+    11
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m11-18",
+   "src": "b4",
+   "num": "18",
+   "q": "Quelle est l'adresse de diffusion du sous-réseau de 10.12.188.156/19 ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "10.12.223.255"
+    },
+    {
+     "l": "b",
+     "t": "10.12.191.255"
+    },
+    {
+     "l": "c",
+     "t": "10.12.191.254"
+    },
+    {
+     "l": "d",
+     "t": "10.12.159.255"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Le réseau est 10.12.160.0/19. La diffusion est la dernière adresse du bloc : 10.12.191.255.",
+   "mod": 11,
+   "mods": [
+    11
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m11-19",
+   "src": "b4",
+   "num": "19",
+   "q": "À quel sous-réseau appartient l'hôte 172.21.96.150/26 ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "172.21.96.192"
+    },
+    {
+     "l": "b",
+     "t": "172.21.96.64"
+    },
+    {
+     "l": "c",
+     "t": "172.21.96.160"
+    },
+    {
+     "l": "d",
+     "t": "172.21.96.128"
+    }
+   ],
+   "ans": [
+    "d"
+   ],
+   "exp": "Les blocs /26 avancent de 64 dans l'octet 4. Celui-ci va de 172.21.96.128 à 172.21.96.191.",
+   "mod": 11,
+   "mods": [
+    11
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m11-20",
+   "src": "b4",
+   "num": "20",
+   "q": "Quelle est l'adresse de diffusion du sous-réseau de 172.21.96.150/26 ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "172.21.96.191"
+    },
+    {
+     "l": "b",
+     "t": "172.21.96.127"
+    },
+    {
+     "l": "c",
+     "t": "172.21.96.190"
+    },
+    {
+     "l": "d",
+     "t": "172.21.96.255"
+    }
+   ],
+   "ans": [
+    "a"
+   ],
+   "exp": "Le réseau est 172.21.96.128/26. La diffusion est la dernière adresse du bloc : 172.21.96.191.",
+   "mod": 11,
+   "mods": [
+    11
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m11-21",
+   "src": "b4",
+   "num": "21",
+   "q": "À quel sous-réseau appartient l'hôte 192.168.26.140/27 ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "192.168.26.96"
+    },
+    {
+     "l": "b",
+     "t": "192.168.26.128"
+    },
+    {
+     "l": "c",
+     "t": "192.168.26.160"
+    },
+    {
+     "l": "d",
+     "t": "192.168.26.144"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Les blocs /27 avancent de 32 dans l'octet 4. Celui-ci va de 192.168.26.128 à 192.168.26.159.",
+   "mod": 11,
+   "mods": [
+    11
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m11-22",
+   "src": "b4",
+   "num": "22",
+   "q": "Quelle est l'adresse de diffusion du sous-réseau de 192.168.26.140/27 ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "192.168.26.191"
+    },
+    {
+     "l": "b",
+     "t": "192.168.26.159"
+    },
+    {
+     "l": "c",
+     "t": "192.168.26.127"
+    },
+    {
+     "l": "d",
+     "t": "192.168.26.158"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Le réseau est 192.168.26.128/27. La diffusion est la dernière adresse du bloc : 192.168.26.159.",
+   "mod": 11,
+   "mods": [
+    11
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m11-23",
+   "src": "b4",
+   "num": "23",
+   "q": "À quel sous-réseau appartient l'hôte 10.12.166.226/28 ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "10.12.166.208"
+    },
+    {
+     "l": "b",
+     "t": "10.12.166.240"
+    },
+    {
+     "l": "c",
+     "t": "10.12.166.224"
+    },
+    {
+     "l": "d",
+     "t": "10.12.166.232"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "Les blocs /28 avancent de 16 dans l'octet 4. Celui-ci va de 10.12.166.224 à 10.12.166.239.",
+   "mod": 11,
+   "mods": [
+    11
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m11-24",
+   "src": "b4",
+   "num": "24",
+   "q": "Quelle est l'adresse de diffusion du sous-réseau de 10.12.166.226/28 ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "10.12.166.223"
+    },
+    {
+     "l": "b",
+     "t": "10.12.166.255"
+    },
+    {
+     "l": "c",
+     "t": "10.12.166.239"
+    },
+    {
+     "l": "d",
+     "t": "10.12.166.238"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "Le réseau est 10.12.166.224/28. La diffusion est la dernière adresse du bloc : 10.12.166.239.",
+   "mod": 11,
+   "mods": [
+    11
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m11-25",
+   "src": "b4",
+   "num": "25",
+   "q": "À quel sous-réseau appartient l'hôte 10.12.78.220/29 ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "10.12.78.224"
+    },
+    {
+     "l": "b",
+     "t": "10.12.78.220"
+    },
+    {
+     "l": "c",
+     "t": "10.12.78.208"
+    },
+    {
+     "l": "d",
+     "t": "10.12.78.216"
+    }
+   ],
+   "ans": [
+    "d"
+   ],
+   "exp": "Les blocs /29 avancent de 8 dans l'octet 4. Celui-ci va de 10.12.78.216 à 10.12.78.223.",
+   "mod": 11,
+   "mods": [
+    11
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m11-26",
+   "src": "b4",
+   "num": "26",
+   "q": "Quelle est l'adresse de diffusion du sous-réseau de 10.12.78.220/29 ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "10.12.78.222"
+    },
+    {
+     "l": "b",
+     "t": "10.12.78.215"
+    },
+    {
+     "l": "c",
+     "t": "10.12.78.231"
+    },
+    {
+     "l": "d",
+     "t": "10.12.78.223"
+    }
+   ],
+   "ans": [
+    "d"
+   ],
+   "exp": "Le réseau est 10.12.78.216/29. La diffusion est la dernière adresse du bloc : 10.12.78.223.",
+   "mod": 11,
+   "mods": [
+    11
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m11-27",
+   "src": "b4",
+   "num": "27",
+   "q": "À quel sous-réseau appartient l'hôte 172.21.116.73/30 ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "172.21.116.74"
+    },
+    {
+     "l": "b",
+     "t": "172.21.116.68"
+    },
+    {
+     "l": "c",
+     "t": "172.21.116.72"
+    },
+    {
+     "l": "d",
+     "t": "172.21.116.76"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "Les blocs /30 avancent de 4 dans l'octet 4. Celui-ci va de 172.21.116.72 à 172.21.116.75.",
+   "mod": 11,
+   "mods": [
+    11
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m11-28",
+   "src": "b4",
+   "num": "28",
+   "q": "Quelle est l'adresse de diffusion du sous-réseau de 172.21.116.73/30 ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "172.21.116.75"
+    },
+    {
+     "l": "b",
+     "t": "172.21.116.74"
+    },
+    {
+     "l": "c",
+     "t": "172.21.116.71"
+    },
+    {
+     "l": "d",
+     "t": "172.21.116.79"
+    }
+   ],
+   "ans": [
+    "a"
+   ],
+   "exp": "Le réseau est 172.21.116.72/30. La diffusion est la dernière adresse du bloc : 172.21.116.75.",
+   "mod": 11,
+   "mods": [
+    11
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m11-29",
+   "src": "b4",
+   "num": "29",
+   "q": "Quel est le plus petit sous-réseau capable d'accueillir 13 hôtes ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "/28"
+    },
+    {
+     "l": "b",
+     "t": "/29"
+    },
+    {
+     "l": "c",
+     "t": "/26"
+    },
+    {
+     "l": "d",
+     "t": "/27"
+    }
+   ],
+   "ans": [
+    "a"
+   ],
+   "exp": "2^4 − 2 = 14 suffit, 2^3 − 2 = 6 non : il faut 4 bits d'hôte.",
+   "mod": 11,
+   "mods": [
+    11
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m11-30",
+   "src": "b4",
+   "num": "30",
+   "q": "Quel est le plus petit sous-réseau capable d'accueillir 45 hôtes ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "/25"
+    },
+    {
+     "l": "b",
+     "t": "/26"
+    },
+    {
+     "l": "c",
+     "t": "/27"
+    },
+    {
+     "l": "d",
+     "t": "/24"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "2^6 − 2 = 62 suffit, 2^5 − 2 = 30 non : il faut 6 bits d'hôte.",
+   "mod": 11,
+   "mods": [
+    11
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m11-31",
+   "src": "b4",
+   "num": "31",
+   "q": "Quel est le plus petit sous-réseau capable d'accueillir 120 hôtes ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "/24"
+    },
+    {
+     "l": "b",
+     "t": "/25"
+    },
+    {
+     "l": "c",
+     "t": "/26"
+    },
+    {
+     "l": "d",
+     "t": "/23"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "2^7 − 2 = 126 suffit, 2^6 − 2 = 62 non : il faut 7 bits d'hôte.",
+   "mod": 11,
+   "mods": [
+    11
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m11-32",
+   "src": "b4",
+   "num": "32",
+   "q": "Quel est le plus petit sous-réseau capable d'accueillir 260 hôtes ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "/22"
+    },
+    {
+     "l": "b",
+     "t": "/23"
+    },
+    {
+     "l": "c",
+     "t": "/24"
+    },
+    {
+     "l": "d",
+     "t": "/21"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "2^9 − 2 = 510 suffit, 2^8 − 2 = 254 non : il faut 9 bits d'hôte.",
+   "mod": 11,
+   "mods": [
+    11
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m12-01",
+   "src": "b4",
+   "num": "1",
+   "q": "Quel préfixe désigne les adresses IPv6 link-local ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "`2000::/3`"
+    },
+    {
+     "l": "b",
+     "t": "`fc00::/7`"
+    },
+    {
+     "l": "c",
+     "t": "`fe80::/10`"
+    },
+    {
+     "l": "d",
+     "t": "`ff00::/8`"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "Ces adresses ne sortent jamais de la liaison.",
+   "mod": 12,
+   "mods": [
+    12
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m12-02",
+   "src": "b4",
+   "num": "2",
+   "q": "Combien de fois peut-on utiliser `::` dans une adresse ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Une seule"
+    },
+    {
+     "l": "b",
+     "t": "Deux"
+    },
+    {
+     "l": "c",
+     "t": "Autant qu'il y a de groupes nuls"
+    },
+    {
+     "l": "d",
+     "t": "Jamais au début"
+    }
+   ],
+   "ans": [
+    "a"
+   ],
+   "exp": "Avec deux `::`, on ne saurait plus combien de groupes nuls placer de chaque côté.",
+   "mod": 12,
+   "mods": [
+    12
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m12-03",
+   "src": "b4",
+   "num": "3",
+   "q": "Quel type d'adresse n'existe pas en IPv6 ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Monodiffusion"
+    },
+    {
+     "l": "b",
+     "t": "Multidiffusion"
+    },
+    {
+     "l": "c",
+     "t": "Diffusion"
+    },
+    {
+     "l": "d",
+     "t": "Anycast"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "La multidiffusion vers tous les nœuds, `ff02::1`, joue ce rôle.",
+   "mod": 12,
+   "mods": [
+    12
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m12-04",
+   "src": "b4",
+   "num": "4",
+   "q": "Quelle est la longueur de préfixe habituelle d'un LAN en IPv6 ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "/48"
+    },
+    {
+     "l": "b",
+     "t": "/56"
+    },
+    {
+     "l": "c",
+     "t": "/64"
+    },
+    {
+     "l": "d",
+     "t": "/128"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "La moitié de l'adresse identifie le réseau, l'autre moitié l'interface. SLAAC en a besoin.",
+   "mod": 12,
+   "mods": [
+    12
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m12-05",
+   "src": "b4",
+   "num": "5",
+   "q": "Un hôte utilise SLAAC seul. D'où vient son préfixe réseau ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "D'un serveur DHCPv6"
+    },
+    {
+     "l": "b",
+     "t": "De l'annonce envoyée par le routeur (RA)"
+    },
+    {
+     "l": "c",
+     "t": "De son adresse MAC"
+    },
+    {
+     "l": "d",
+     "t": "Du serveur DNS"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "L'hôte construit lui-même la fin de l'adresse.",
+   "mod": 12,
+   "mods": [
+    12
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m12-06",
+   "src": "b4",
+   "num": "6",
+   "q": "Dans l'adresse `2001:db8:acad:12::1/64`, quel groupe désigne le sous-réseau si l'entreprise a reçu un /48 ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "`db8`"
+    },
+    {
+     "l": "b",
+     "t": "`acad`"
+    },
+    {
+     "l": "c",
+     "t": "`12`"
+    },
+    {
+     "l": "d",
+     "t": "`1`"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "Le /48 couvre les trois premiers groupes. Le quatrième sert à numéroter les sous-réseaux.",
+   "mod": 12,
+   "mods": [
+    12
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m12-07",
+   "src": "b4",
+   "num": "7",
+   "q": "Que fournit un serveur DHCPv6 sans état ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "L'adresse et le préfixe"
+    },
+    {
+     "l": "b",
+     "t": "Les autres paramètres, comme les serveurs DNS, mais pas l'adresse"
+    },
+    {
+     "l": "c",
+     "t": "Uniquement la passerelle"
+    },
+    {
+     "l": "d",
+     "t": "Rien, il est désactivé"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "L'hôte crée son adresse par SLAAC. En IPv6, la passerelle est toujours apprise par le RA.",
+   "mod": 12,
+   "mods": [
+    12
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m12-08",
+   "src": "b4",
+   "num": "8",
+   "q": "Quelles sont les DEUX écritures valides de la même adresse ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "`2001:db8::a:0:0:1`"
+    },
+    {
+     "l": "b",
+     "t": "`2001:db8:0:0:a::1`"
+    },
+    {
+     "l": "c",
+     "t": "`2001:db8::a::1`"
+    },
+    {
+     "l": "d",
+     "t": "`2001:db8::a:1`"
+    }
+   ],
+   "ans": [
+    "a",
+    "b"
+   ],
+   "exp": "L'adresse complète est `2001:db8:0:0:a:0:0:1`. `::` ne peut apparaître qu'une fois, et la dernière écriture désigne une autre adresse.",
+   "mod": 12,
+   "mods": [
+    12
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m12-09",
+   "src": "b4",
+   "num": "9",
+   "q": "Quelle est la forme courte de `2001:0db8:0000:0000:0000:6e3c:0000:0016` ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "`2001:db8::6e3c:0:160`"
+    },
+    {
+     "l": "b",
+     "t": "`2001:db8::6e3c:0:16`"
+    },
+    {
+     "l": "c",
+     "t": "`2001:db8:6e3c:0:16`"
+    },
+    {
+     "l": "d",
+     "t": "`2001:db80::6e3c:0:16`"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "On retire les zéros en tête de chaque groupe, puis on remplace la plus longue suite de groupes nuls par `::`.",
+   "mod": 12,
+   "mods": [
+    12
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m12-10",
+   "src": "b4",
+   "num": "10",
+   "q": "Quelle est la forme courte de `fe80:0000:0000:0000:0653:b145:0000:0aa6` ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "`fe80:653:b145:0:aa6`"
+    },
+    {
+     "l": "b",
+     "t": "`fe80::653:b145:0:aa6`"
+    },
+    {
+     "l": "c",
+     "t": "`fe80::653:b145:0:aa60`"
+    },
+    {
+     "l": "d",
+     "t": "`fe8::653:b145:0:aa6`"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "On retire les zéros en tête de chaque groupe, puis on remplace la plus longue suite de groupes nuls par `::`.",
+   "mod": 12,
+   "mods": [
+    12
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m12-11",
+   "src": "b4",
+   "num": "11",
+   "q": "Quelle est la forme courte de `2001:0db8:0091:0000:0000:0000:0000:000a` ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "`2001:db8:91::a`"
+    },
+    {
+     "l": "b",
+     "t": "`2001:db8:91:a`"
+    },
+    {
+     "l": "c",
+     "t": "`2001:db80:91::a`"
+    },
+    {
+     "l": "d",
+     "t": "`2001:db8:91::a0`"
+    }
+   ],
+   "ans": [
+    "a"
+   ],
+   "exp": "On retire les zéros en tête de chaque groupe, puis on remplace la plus longue suite de groupes nuls par `::`.",
+   "mod": 12,
+   "mods": [
+    12
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m12-12",
+   "src": "b4",
+   "num": "12",
+   "q": "Quelle est la forme courte de `2001:0db8:0f9a:f91e:0000:0000:0000:a411` ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "`2001:db80:f9a:f91e::a411`"
+    },
+    {
+     "l": "b",
+     "t": "`2001:db8:f9a:f91e::a4110`"
+    },
+    {
+     "l": "c",
+     "t": "`2001:db8:f9a:f91e:a411`"
+    },
+    {
+     "l": "d",
+     "t": "`2001:db8:f9a:f91e::a411`"
+    }
+   ],
+   "ans": [
+    "d"
+   ],
+   "exp": "On retire les zéros en tête de chaque groupe, puis on remplace la plus longue suite de groupes nuls par `::`.",
+   "mod": 12,
+   "mods": [
+    12
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m12-13",
+   "src": "b4",
+   "num": "13",
+   "q": "Quel identifiant d'interface EUI-64 donne l'adresse MAC `d0-76-db-46-a4-93` ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "`d276:dbfe:ff46:a493`"
+    },
+    {
+     "l": "b",
+     "t": "`d076:dbff:fe46:a493`"
+    },
+    {
+     "l": "c",
+     "t": "`d276:dbff:fe46:a493`"
+    },
+    {
+     "l": "d",
+     "t": "`d176:dbff:fe46:a493`"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "On insère `fffe` au milieu et on inverse le 7e bit : d0 devient d2.",
+   "mod": 12,
+   "mods": [
+    12
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m12-14",
+   "src": "b4",
+   "num": "14",
+   "q": "Quel identifiant d'interface EUI-64 donne l'adresse MAC `08-c8-be-98-54-6c` ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "`09c8:beff:fe98:546c`"
+    },
+    {
+     "l": "b",
+     "t": "`08c8:beff:fe98:546c`"
+    },
+    {
+     "l": "c",
+     "t": "`0ac8:beff:fe98:546c`"
+    },
+    {
+     "l": "d",
+     "t": "`0ac8:befe:ff98:546c`"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "On insère `fffe` au milieu et on inverse le 7e bit : 08 devient 0a.",
+   "mod": 12,
+   "mods": [
+    12
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m12-15",
+   "src": "b4",
+   "num": "15",
+   "q": "Quel identifiant d'interface EUI-64 donne l'adresse MAC `70-c2-1c-ce-8b-fa` ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "`72c2:1cff:fece:8bfa`"
+    },
+    {
+     "l": "b",
+     "t": "`72c2:1cfe:ffce:8bfa`"
+    },
+    {
+     "l": "c",
+     "t": "`71c2:1cff:fece:8bfa`"
+    },
+    {
+     "l": "d",
+     "t": "`70c2:1cff:fece:8bfa`"
+    }
+   ],
+   "ans": [
+    "a"
+   ],
+   "exp": "On insère `fffe` au milieu et on inverse le 7e bit : 70 devient 72.",
+   "mod": 12,
+   "mods": [
+    12
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m13-01",
+   "src": "b4",
+   "num": "1",
+   "q": "Quel message ICMP répond à une demande d'écho ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Délai dépassé"
+    },
+    {
+     "l": "b",
+     "t": "Réponse d'écho"
+    },
+    {
+     "l": "c",
+     "t": "Destination inaccessible"
+    },
+    {
+     "l": "d",
+     "t": "Redirection"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "C'est le couple utilisé par `ping`.",
+   "mod": 13,
+   "mods": [
+    13
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m13-02",
+   "src": "b4",
+   "num": "2",
+   "q": "Que teste `ping 127.0.0.1` ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "La passerelle"
+    },
+    {
+     "l": "b",
+     "t": "Le câble réseau"
+    },
+    {
+     "l": "c",
+     "t": "La pile TCP/IP de la machine"
+    },
+    {
+     "l": "d",
+     "t": "Le serveur DNS"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "L'adresse de bouclage ne quitte jamais l'hôte.",
+   "mod": 13,
+   "mods": [
+    13
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m13-03",
+   "src": "b4",
+   "num": "3",
+   "q": "Quelle commande montre les routeurs traversés jusqu'à une destination ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "`ping`"
+    },
+    {
+     "l": "b",
+     "t": "`traceroute`"
+    },
+    {
+     "l": "c",
+     "t": "`arp -a`"
+    },
+    {
+     "l": "d",
+     "t": "`nslookup`"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Elle s'appelle `tracert` sous Windows.",
+   "mod": 13,
+   "mods": [
+    13
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m13-04",
+   "src": "b4",
+   "num": "4",
+   "q": "Comment traceroute fait-il répondre chaque routeur du chemin ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Il envoie un paquet à chaque adresse connue"
+    },
+    {
+     "l": "b",
+     "t": "Il augmente le TTL de 1 à chaque essai"
+    },
+    {
+     "l": "c",
+     "t": "Il interroge le serveur DNS"
+    },
+    {
+     "l": "d",
+     "t": "Il lit la table de routage du premier routeur"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Le routeur où le TTL atteint zéro renvoie un message « délai dépassé », et révèle ainsi son adresse.",
+   "mod": 13,
+   "mods": [
+    13
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m13-05",
+   "src": "b4",
+   "num": "5",
+   "q": "Un ping vers une adresse IP réussit, mais pas vers le nom du même serveur. Où est le problème ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Dans le câblage"
+    },
+    {
+     "l": "b",
+     "t": "Dans la passerelle par défaut"
+    },
+    {
+     "l": "c",
+     "t": "Dans la résolution de noms (DNS)"
+    },
+    {
+     "l": "d",
+     "t": "Dans le serveur distant"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "L'adresse répond : les couches 1 à 3 fonctionnent.",
+   "mod": 13,
+   "mods": [
+    13
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m13-06",
+   "src": "b4",
+   "num": "6",
+   "q": "Quel message ICMPv6 un routeur envoie-t-il pour annoncer le préfixe du réseau ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "NS"
+    },
+    {
+     "l": "b",
+     "t": "NA"
+    },
+    {
+     "l": "c",
+     "t": "RS"
+    },
+    {
+     "l": "d",
+     "t": "RA"
+    }
+   ],
+   "ans": [
+    "d"
+   ],
+   "exp": "L'annonce de routeur sert à la configuration automatique des hôtes.",
+   "mod": 13,
+   "mods": [
+    13
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m13-07",
+   "src": "b4",
+   "num": "7",
+   "q": "Dans quel ordre tester pour isoler une panne depuis un poste ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Serveur distant, passerelle, bouclage"
+    },
+    {
+     "l": "b",
+     "t": "Bouclage, passerelle, serveur distant"
+    },
+    {
+     "l": "c",
+     "t": "Passerelle, bouclage, serveur distant"
+    },
+    {
+     "l": "d",
+     "t": "DNS, serveur distant, bouclage"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "On va du plus proche au plus lointain : le premier échec désigne la zone en panne.",
+   "mod": 13,
+   "mods": [
+    13
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m13-08",
+   "src": "b4",
+   "num": "8",
+   "q": "Un ping affiche « délai dépassé » sans autre message. Quelles sont les DEUX causes possibles ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Un pare-feu supprime les requêtes sans répondre"
+    },
+    {
+     "l": "b",
+     "t": "Le serveur est éteint"
+    },
+    {
+     "l": "c",
+     "t": "Le nom n'a pas pu être résolu"
+    },
+    {
+     "l": "d",
+     "t": "L'adresse de bouclage est mal configurée"
+    }
+   ],
+   "ans": [
+    "a",
+    "b"
+   ],
+   "exp": "L'absence de réponse n'est pas une preuve de panne. Un nom inconnu produirait une erreur immédiate.",
+   "mod": 13,
+   "mods": [
+    13
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m14-01",
+   "src": "b5",
+   "num": "1",
+   "q": "Quel protocole de transport garantit la livraison des données ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "TCP"
+    },
+    {
+     "l": "b",
+     "t": "UDP"
+    },
+    {
+     "l": "c",
+     "t": "IP"
+    },
+    {
+     "l": "d",
+     "t": "ICMP"
+    }
+   ],
+   "ans": [
+    "a"
+   ],
+   "exp": "TCP numérote les octets, attend des accusés de réception et renvoie ce qui manque.",
+   "mod": 14,
+   "mods": [
+    14
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m14-02",
+   "src": "b5",
+   "num": "2",
+   "q": "Quels messages ouvrent une connexion TCP, dans l'ordre ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "ACK, SYN, SYN-ACK"
+    },
+    {
+     "l": "b",
+     "t": "SYN, SYN-ACK, ACK"
+    },
+    {
+     "l": "c",
+     "t": "SYN, ACK, FIN"
+    },
+    {
+     "l": "d",
+     "t": "FIN, ACK, FIN"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Trois étapes. La fermeture utilise FIN et ACK.",
+   "mod": 14,
+   "mods": [
+    14
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m14-03",
+   "src": "b5",
+   "num": "3",
+   "q": "Que contient une socket ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Une adresse MAC et un port"
+    },
+    {
+     "l": "b",
+     "t": "Une adresse IP et un port"
+    },
+    {
+     "l": "c",
+     "t": "Deux adresses IP"
+    },
+    {
+     "l": "d",
+     "t": "Un nom de domaine et un port"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Exemple : `192.168.1.10:443`.",
+   "mod": 14,
+   "mods": [
+    14
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m14-04",
+   "src": "b5",
+   "num": "4",
+   "q": "Pourquoi la voix en direct utilise-t-elle UDP ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Parce qu'UDP chiffre les données"
+    },
+    {
+     "l": "b",
+     "t": "Parce qu'un paquet renvoyé en retard ne sert plus à rien"
+    },
+    {
+     "l": "c",
+     "t": "Parce qu'UDP remet les paquets dans l'ordre"
+    },
+    {
+     "l": "d",
+     "t": "Parce que TCP ne fonctionne pas sur un LAN"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Une petite perte s'entend moins qu'une attente.",
+   "mod": 14,
+   "mods": [
+    14
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m14-05",
+   "src": "b5",
+   "num": "5",
+   "q": "Votre navigateur ouvre une page. Dans quelle plage son port source est-il choisi ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "0 à 1023"
+    },
+    {
+     "l": "b",
+     "t": "1024 à 49151"
+    },
+    {
+     "l": "c",
+     "t": "49152 à 65535"
+    },
+    {
+     "l": "d",
+     "t": "C'est toujours le port 443"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "La plage dynamique, selon l'IANA. 443 est le port de destination. Certains systèmes utilisent une plage un peu différente.",
+   "mod": 14,
+   "mods": [
+    14
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m14-06",
+   "src": "b5",
+   "num": "6",
+   "q": "À quoi sert la fenêtre annoncée par un récepteur TCP ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "À choisir le chemin"
+    },
+    {
+     "l": "b",
+     "t": "À indiquer combien d'octets il peut encore recevoir"
+    },
+    {
+     "l": "c",
+     "t": "À compter les routeurs traversés"
+    },
+    {
+     "l": "d",
+     "t": "À fermer la connexion"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "C'est le contrôle de flux : il évite de submerger le récepteur.",
+   "mod": 14,
+   "mods": [
+    14
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m14-07",
+   "src": "b5",
+   "num": "7",
+   "q": "Un client a reçu correctement les octets 1 à 3000. Quel numéro d'accusé de réception envoie-t-il ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "1"
+    },
+    {
+     "l": "b",
+     "t": "3000"
+    },
+    {
+     "l": "c",
+     "t": "3001"
+    },
+    {
+     "l": "d",
+     "t": "6000"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "L'accusé indique le prochain octet attendu.",
+   "mod": 14,
+   "mods": [
+    14
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m14-08",
+   "src": "b5",
+   "num": "8",
+   "q": "Quels DEUX champs sont présents dans l'en-tête TCP et absents de l'en-tête UDP ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Le numéro de séquence"
+    },
+    {
+     "l": "b",
+     "t": "La taille de fenêtre"
+    },
+    {
+     "l": "c",
+     "t": "Le port source"
+    },
+    {
+     "l": "d",
+     "t": "La somme de contrôle"
+    }
+   ],
+   "ans": [
+    "a",
+    "b"
+   ],
+   "exp": "L'en-tête UDP se limite aux deux ports, à la longueur et à la somme de contrôle.",
+   "mod": 14,
+   "mods": [
+    14
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m14-09",
+   "src": "b5",
+   "num": "9",
+   "q": "Quel port le service SSH utilise-t-il ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "22"
+    },
+    {
+     "l": "b",
+     "t": "25"
+    },
+    {
+     "l": "c",
+     "t": "443"
+    },
+    {
+     "l": "d",
+     "t": "161"
+    }
+   ],
+   "ans": [
+    "a"
+   ],
+   "exp": "SSH : port 22, transport TCP.",
+   "mod": 14,
+   "mods": [
+    14
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m14-10",
+   "src": "b5",
+   "num": "10",
+   "q": "Quel port le service Telnet utilise-t-il ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "23"
+    },
+    {
+     "l": "b",
+     "t": "443"
+    },
+    {
+     "l": "c",
+     "t": "161"
+    },
+    {
+     "l": "d",
+     "t": "53"
+    }
+   ],
+   "ans": [
+    "a"
+   ],
+   "exp": "Telnet : port 23, transport TCP.",
+   "mod": 14,
+   "mods": [
+    14
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m14-11",
+   "src": "b5",
+   "num": "11",
+   "q": "Quel port le service SMTP utilise-t-il ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "161"
+    },
+    {
+     "l": "b",
+     "t": "25"
+    },
+    {
+     "l": "c",
+     "t": "143"
+    },
+    {
+     "l": "d",
+     "t": "443"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "SMTP : port 25, transport TCP.",
+   "mod": 14,
+   "mods": [
+    14
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m14-12",
+   "src": "b5",
+   "num": "12",
+   "q": "Quel port le service DNS utilise-t-il ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "22"
+    },
+    {
+     "l": "b",
+     "t": "443"
+    },
+    {
+     "l": "c",
+     "t": "80"
+    },
+    {
+     "l": "d",
+     "t": "53"
+    }
+   ],
+   "ans": [
+    "d"
+   ],
+   "exp": "DNS : port 53, transport UDP et TCP.",
+   "mod": 14,
+   "mods": [
+    14
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m14-13",
+   "src": "b5",
+   "num": "13",
+   "q": "Quel port le service TFTP utilise-t-il ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "80"
+    },
+    {
+     "l": "b",
+     "t": "22"
+    },
+    {
+     "l": "c",
+     "t": "69"
+    },
+    {
+     "l": "d",
+     "t": "53"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "TFTP : port 69, transport UDP.",
+   "mod": 14,
+   "mods": [
+    14
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m14-14",
+   "src": "b5",
+   "num": "14",
+   "q": "Quel port le service IMAP utilise-t-il ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "110"
+    },
+    {
+     "l": "b",
+     "t": "143"
+    },
+    {
+     "l": "c",
+     "t": "25"
+    },
+    {
+     "l": "d",
+     "t": "69"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "IMAP : port 143, transport TCP.",
+   "mod": 14,
+   "mods": [
+    14
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m14-15",
+   "src": "b5",
+   "num": "15",
+   "q": "Quel port le service SNMP utilise-t-il ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "161"
+    },
+    {
+     "l": "b",
+     "t": "443"
+    },
+    {
+     "l": "c",
+     "t": "143"
+    },
+    {
+     "l": "d",
+     "t": "23"
+    }
+   ],
+   "ans": [
+    "a"
+   ],
+   "exp": "SNMP : port 161, transport UDP.",
+   "mod": 14,
+   "mods": [
+    14
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m14-16",
+   "src": "b5",
+   "num": "16",
+   "q": "Quel port le service HTTPS utilise-t-il ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "53"
+    },
+    {
+     "l": "b",
+     "t": "443"
+    },
+    {
+     "l": "c",
+     "t": "143"
+    },
+    {
+     "l": "d",
+     "t": "80"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "HTTPS : port 443, transport TCP.",
+   "mod": 14,
+   "mods": [
+    14
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m15-01",
+   "src": "b5",
+   "num": "1",
+   "q": "Quel enregistrement DNS associe un nom à une adresse IPv6 ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "A"
+    },
+    {
+     "l": "b",
+     "t": "AAAA"
+    },
+    {
+     "l": "c",
+     "t": "MX"
+    },
+    {
+     "l": "d",
+     "t": "NS"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "A concerne IPv4, MX la messagerie et NS les serveurs de noms.",
+   "mod": 15,
+   "mods": [
+    15
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m15-02",
+   "src": "b5",
+   "num": "2",
+   "q": "Quel protocole envoie un mail d'un serveur à l'autre ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "SMTP"
+    },
+    {
+     "l": "b",
+     "t": "POP3"
+    },
+    {
+     "l": "c",
+     "t": "IMAP"
+    },
+    {
+     "l": "d",
+     "t": "SNMP"
+    }
+   ],
+   "ans": [
+    "a"
+   ],
+   "exp": "POP3 et IMAP servent à lire sa boîte.",
+   "mod": 15,
+   "mods": [
+    15
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m15-03",
+   "src": "b5",
+   "num": "3",
+   "q": "Quel est le premier message d'un client DHCP sans adresse ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "REQUEST"
+    },
+    {
+     "l": "b",
+     "t": "OFFER"
+    },
+    {
+     "l": "c",
+     "t": "DISCOVER"
+    },
+    {
+     "l": "d",
+     "t": "ACK"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "Il part en diffusion, car le client ne connaît aucun serveur.",
+   "mod": 15,
+   "mods": [
+    15
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m15-04",
+   "src": "b5",
+   "num": "4",
+   "q": "Un utilisateur lit ses mails sur son téléphone et sur son ordinateur, et veut les retrouver partout. Quel protocole choisir ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "POP3"
+    },
+    {
+     "l": "b",
+     "t": "IMAP"
+    },
+    {
+     "l": "c",
+     "t": "SMTP"
+    },
+    {
+     "l": "d",
+     "t": "TFTP"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "IMAP laisse les messages sur le serveur. POP3 les télécharge et, par défaut, les supprime du serveur.",
+   "mod": 15,
+   "mods": [
+    15
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m15-05",
+   "src": "b5",
+   "num": "5",
+   "q": "Dans un échange pair-à-pair, quel est le rôle d'une machine ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Toujours client"
+    },
+    {
+     "l": "b",
+     "t": "Toujours serveur"
+    },
+    {
+     "l": "c",
+     "t": "Client et serveur"
+    },
+    {
+     "l": "d",
+     "t": "Routeur"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "Chaque machine peut demander et fournir des ressources.",
+   "mod": 15,
+   "mods": [
+    15
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m15-06",
+   "src": "b5",
+   "num": "6",
+   "q": "Quelle commande interroge un serveur DNS à la main ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "`ipconfig /flushdns`"
+    },
+    {
+     "l": "b",
+     "t": "`nslookup`"
+    },
+    {
+     "l": "c",
+     "t": "`tracert`"
+    },
+    {
+     "l": "d",
+     "t": "`netstat`"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "`ipconfig /flushdns` vide le cache local sans rien interroger.",
+   "mod": 15,
+   "mods": [
+    15
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m15-07",
+   "src": "b5",
+   "num": "7",
+   "q": "Pourquoi le message REQUEST d'un client DHCP part-il en diffusion alors qu'il connaît déjà un serveur ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Par erreur"
+    },
+    {
+     "l": "b",
+     "t": "Pour prévenir aussi les autres serveurs que leur offre n'est pas retenue"
+    },
+    {
+     "l": "c",
+     "t": "Pour trouver la passerelle"
+    },
+    {
+     "l": "d",
+     "t": "Pour vérifier le nom de domaine"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Plusieurs serveurs ont pu répondre à DISCOVER. Ceux qui ne sont pas choisis libèrent l'adresse proposée.",
+   "mod": 15,
+   "mods": [
+    15
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m15-08",
+   "src": "b5",
+   "num": "8",
+   "q": "Quels DEUX protocoles transportent des données en clair ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "HTTP"
+    },
+    {
+     "l": "b",
+     "t": "Telnet"
+    },
+    {
+     "l": "c",
+     "t": "HTTPS"
+    },
+    {
+     "l": "d",
+     "t": "SSH"
+    }
+   ],
+   "ans": [
+    "a",
+    "b"
+   ],
+   "exp": "Un mot de passe envoyé avec l'un des deux premiers se lit directement dans une capture.",
+   "mod": 15,
+   "mods": [
+    15
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m15-09",
+   "src": "b5",
+   "num": "9",
+   "q": "Une capture montre du trafic vers le port 69 en UDP. De quel service s'agit-il ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "SNMP"
+    },
+    {
+     "l": "b",
+     "t": "Telnet"
+    },
+    {
+     "l": "c",
+     "t": "TFTP"
+    },
+    {
+     "l": "d",
+     "t": "SSH"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "Le port 69 est réservé à TFTP.",
+   "mod": 15,
+   "mods": [
+    15
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m15-10",
+   "src": "b5",
+   "num": "10",
+   "q": "Une capture montre du trafic vers le port 110 en TCP. De quel service s'agit-il ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "POP3"
+    },
+    {
+     "l": "b",
+     "t": "IMAP"
+    },
+    {
+     "l": "c",
+     "t": "Telnet"
+    },
+    {
+     "l": "d",
+     "t": "SMTP"
+    }
+   ],
+   "ans": [
+    "a"
+   ],
+   "exp": "Le port 110 est réservé à POP3.",
+   "mod": 15,
+   "mods": [
+    15
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m16-01",
+   "src": "b6",
+   "num": "1",
+   "q": "Quel programme malveillant se propage seul d'une machine à l'autre par le réseau ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Un cheval de Troie"
+    },
+    {
+     "l": "b",
+     "t": "Un ver"
+    },
+    {
+     "l": "c",
+     "t": "Un logiciel publicitaire"
+    },
+    {
+     "l": "d",
+     "t": "Une porte dérobée"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Un cheval de Troie se fait passer pour un programme utile et attend que l'utilisateur l'ouvre.",
+   "mod": 16,
+   "mods": [
+    16
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m16-02",
+   "src": "b6",
+   "num": "2",
+   "q": "Quel protocole utiliser pour administrer un routeur à distance ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Telnet"
+    },
+    {
+     "l": "b",
+     "t": "SSH"
+    },
+    {
+     "l": "c",
+     "t": "TFTP"
+    },
+    {
+     "l": "d",
+     "t": "HTTP"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "SSH chiffre toute la session, mot de passe compris.",
+   "mod": 16,
+   "mods": [
+    16
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m16-03",
+   "src": "b6",
+   "num": "3",
+   "q": "Que signifient les trois lettres AAA ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Accès, adresse, attaque"
+    },
+    {
+     "l": "b",
+     "t": "Authentification, autorisation, traçabilité (accounting)"
+    },
+    {
+     "l": "c",
+     "t": "Audit, analyse, alerte"
+    },
+    {
+     "l": "d",
+     "t": "Antivirus, antispam, antirançon"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Qui êtes-vous, que pouvez-vous faire, qu'avez-vous fait.",
+   "mod": 16,
+   "mods": [
+    16
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m16-04",
+   "src": "b6",
+   "num": "4",
+   "q": "Un attaquant sature un serveur web avec des milliers de machines infectées. De quelle attaque s'agit-il ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Hameçonnage"
+    },
+    {
+     "l": "b",
+     "t": "Homme du milieu"
+    },
+    {
+     "l": "c",
+     "t": "Déni de service distribué (DDoS)"
+    },
+    {
+     "l": "d",
+     "t": "Force brute"
+    }
+   ],
+   "ans": [
+    "c"
+   ],
+   "exp": "Le but est de rendre le service indisponible, pas d'y entrer.",
+   "mod": 16,
+   "mods": [
+    16
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m16-05",
+   "src": "b6",
+   "num": "5",
+   "q": "Quelle commande Cisco bloque les tentatives de connexion pendant 2 minutes après 3 échecs en 1 minute ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "`exec-timeout 2 0`"
+    },
+    {
+     "l": "b",
+     "t": "`login block-for 120 attempts 3 within 60`"
+    },
+    {
+     "l": "c",
+     "t": "`security passwords min-length 3`"
+    },
+    {
+     "l": "d",
+     "t": "`service password-encryption`"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "`exec-timeout` ferme une session inactive, sans rapport avec les échecs.",
+   "mod": 16,
+   "mods": [
+    16
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m16-06",
+   "src": "b6",
+   "num": "6",
+   "q": "Que faire en premier quand on reçoit un équipement neuf ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Le brancher à Internet pour les mises à jour"
+    },
+    {
+     "l": "b",
+     "t": "Changer les identifiants par défaut"
+    },
+    {
+     "l": "c",
+     "t": "Désactiver les journaux"
+    },
+    {
+     "l": "d",
+     "t": "Copier la configuration d'un voisin"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Les identifiants d'usine sont publics.",
+   "mod": 16,
+   "mods": [
+    16
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m16-07",
+   "src": "b6",
+   "num": "7",
+   "q": "`crypto key generate rsa` est refusée sur un routeur neuf. Que manque-t-il ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Une adresse IP sur chaque interface"
+    },
+    {
+     "l": "b",
+     "t": "Un nom d'hôte et un nom de domaine"
+    },
+    {
+     "l": "c",
+     "t": "Un compte utilisateur"
+    },
+    {
+     "l": "d",
+     "t": "La commande `transport input ssh`"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Le nom de la clé est formé à partir des deux. Le compte et les lignes VTY viennent ensuite.",
+   "mod": 16,
+   "mods": [
+    16
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m16-08",
+   "src": "b6",
+   "num": "8",
+   "q": "Quelles DEUX mesures protègent une ligne VTY ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "`transport input ssh`"
+    },
+    {
+     "l": "b",
+     "t": "`login local`"
+    },
+    {
+     "l": "c",
+     "t": "`no ip domain-lookup`"
+    },
+    {
+     "l": "d",
+     "t": "`logging synchronous`"
+    }
+   ],
+   "ans": [
+    "a",
+    "b"
+   ],
+   "exp": "La première interdit Telnet, la seconde exige un compte. Les deux autres sont du confort.",
+   "mod": 16,
+   "mods": [
+    16
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m17-01",
+   "src": "b6",
+   "num": "1",
+   "q": "Quelle méthode de dépannage commence par vérifier les câbles ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Descendante"
+    },
+    {
+     "l": "b",
+     "t": "Ascendante"
+    },
+    {
+     "l": "c",
+     "t": "Diviser pour régner"
+    },
+    {
+     "l": "d",
+     "t": "Par substitution"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Elle part de la couche 1 et remonte. La méthode descendante part de l'application.",
+   "mod": 17,
+   "mods": [
+    17
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m17-02",
+   "src": "b6",
+   "num": "2",
+   "q": "Quel type de document montre les adresses et les réseaux ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Un schéma physique"
+    },
+    {
+     "l": "b",
+     "t": "Un schéma logique"
+    },
+    {
+     "l": "c",
+     "t": "Un inventaire du matériel"
+    },
+    {
+     "l": "d",
+     "t": "Un devis"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Le schéma physique montre les emplacements et le câblage.",
+   "mod": 17,
+   "mods": [
+    17
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m17-03",
+   "src": "b6",
+   "num": "3",
+   "q": "Que fait `show version` ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Elle affiche la version d'IOS, le matériel et la durée de fonctionnement"
+    },
+    {
+     "l": "b",
+     "t": "Elle affiche la configuration active"
+    },
+    {
+     "l": "c",
+     "t": "Elle liste les voisins"
+    },
+    {
+     "l": "d",
+     "t": "Elle met l'équipement à jour"
+    }
+   ],
+   "ans": [
+    "a"
+   ],
+   "exp": "Utile avant une mise à jour ou après un redémarrage inattendu.",
+   "mod": 17,
+   "mods": [
+    17
+   ],
+   "diff": "facile"
+  },
+  {
+   "id": "m17-04",
+   "src": "b6",
+   "num": "4",
+   "q": "Quelle commande liste les équipements Cisco directement reliés ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "`show ip route`"
+    },
+    {
+     "l": "b",
+     "t": "`show cdp neighbors`"
+    },
+    {
+     "l": "c",
+     "t": "`show interfaces`"
+    },
+    {
+     "l": "d",
+     "t": "`show arp`"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "CDP travaille en couche 2 : le voisin apparaît même sans adresse IP.",
+   "mod": 17,
+   "mods": [
+    17
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m17-05",
+   "src": "b6",
+   "num": "5",
+   "q": "Un site de 12 personnes n'a qu'un commutateur. Quel est son principal point faible ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Il manque des adresses IP"
+    },
+    {
+     "l": "b",
+     "t": "Une seule panne arrête tout le réseau"
+    },
+    {
+     "l": "c",
+     "t": "Les trames sont trop grandes"
+    },
+    {
+     "l": "d",
+     "t": "Le DNS ne peut pas fonctionner"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "C'est un point de défaillance unique. Un second commutateur ou un équipement de rechange réduit le risque.",
+   "mod": 17,
+   "mods": [
+    17
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m17-06",
+   "src": "b6",
+   "num": "6",
+   "q": "Vous avez une théorie sur la cause d'une panne. Quelle est l'étape suivante ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Rédiger le compte rendu"
+    },
+    {
+     "l": "b",
+     "t": "Tester cette théorie"
+    },
+    {
+     "l": "c",
+     "t": "Remplacer l'équipement"
+    },
+    {
+     "l": "d",
+     "t": "Prévenir l'opérateur"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "On vérifie avant de modifier. Le compte rendu vient à la fin.",
+   "mod": 17,
+   "mods": [
+    17
+   ],
+   "diff": "moyen"
+  },
+  {
+   "id": "m17-07",
+   "src": "b6",
+   "num": "7",
+   "q": "Deux commutateurs reliés affichent beaucoup de collisions tardives et un débit très faible. Quelle est la cause probable ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "Une passerelle erronée"
+    },
+    {
+     "l": "b",
+     "t": "Un côté en duplex intégral, l'autre en semi-duplex"
+    },
+    {
+     "l": "c",
+     "t": "Un serveur DHCP en double"
+    },
+    {
+     "l": "d",
+     "t": "Un TTL trop court"
+    }
+   ],
+   "ans": [
+    "b"
+   ],
+   "exp": "Le côté semi-duplex croit voir des collisions pendant que l'autre émet normalement.",
+   "mod": 17,
+   "mods": [
+    17
+   ],
+   "diff": "difficile"
+  },
+  {
+   "id": "m17-08",
+   "src": "b6",
+   "num": "8",
+   "q": "Un seul poste ne joint plus rien, les autres fonctionnent. Quelles sont les DEUX vérifications les plus utiles ?",
+   "opts": [
+    {
+     "l": "a",
+     "t": "`ipconfig` sur ce poste"
+    },
+    {
+     "l": "b",
+     "t": "Le câble et le voyant du port"
+    },
+    {
+     "l": "c",
+     "t": "La table de routage de l'opérateur"
+    },
+    {
+     "l": "d",
+     "t": "Le redémarrage du commutateur principal"
+    }
+   ],
+   "ans": [
+    "a",
+    "b"
+   ],
+   "exp": "Un problème limité à un poste se cherche sur ce poste. Redémarrer le commutateur couperait tout le monde.",
+   "mod": 17,
+   "mods": [
+    17
+   ],
+   "diff": "difficile"
+  }
+ ]
+}
